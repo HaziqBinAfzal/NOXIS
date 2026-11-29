@@ -1,0 +1,122 @@
+[
+  {
+    "epoch": 1,
+    "training_loss": 0.17817719451018743
+  },
+  {
+    "epoch": 2,
+    "training_loss": 0.058308495112827846
+  },
+  {
+    "epoch": 3,
+    "training_loss": 0.030172643129314693
+  },
+  {
+    "epoch": 4,
+    "training_loss": 0.020694771536758968
+  },
+  {
+    "epoch": 5,
+    "training_loss": 0.015708030446299485
+  },
+  {
+    "epoch": 6,
+    "training_loss": 0.012895430741565569
+  },
+  {
+    "epoch": 7,
+    "training_loss": 0.010625289944665772
+  },
+  {
+    "epoch": 8,
+    "training_loss": 0.00866014240309596
+  },
+  {
+    "epoch": 9,
+    "training_loss": 0.0069962825413261145
+  },
+  {
+    "epoch": 10,
+    "training_loss": 0.005808077491819858
+  },
+  {
+    "epoch": 11,
+    "training_loss": 0.005180277757878814
+  },
+  {
+    "epoch": 12,
+    "training_loss": 0.00468527537371431
+  },
+  {
+    "epoch": 13,
+    "training_loss": 0.0043477724173239295
+  },
+  {
+    "epoch": 14,
+    "training_loss": 0.004108775042529617
+  },
+  {
+    "epoch": 15,
+    "training_loss": 0.003936227659827897
+  },
+  {
+    "epoch": 16,
+    "training_loss": 0.0036994505341031722
+  },
+  {
+    "epoch": 17,
+    "training_loss": 0.003534028981147068
+  },
+  {
+    "epoch": 18,
+    "training_loss": 0.0033858565533799786
+  },
+  {
+    "epoch": 19,
+    "training_loss": 0.0032629804672407252
+  },
+  {
+    "epoch": 20,
+    "training_loss": 0.0031310871123735396
+  },
+  {
+    "epoch": 21,
+    "training_loss": 0.0029909044823476245
+  },
+  {
+    "epoch": 22,
+    "training_loss": 0.002844029063624995
+  },
+  {
+    "epoch": 23,
+    "training_loss": 0.0026859197885330233
+  },
+  {
+    "epoch": 24,
+    "training_loss": 0.002555553416854569
+  },
+  {
+    "epoch": 25,
+    "training_loss": 0.002456372503989509
+  },
+  {
+    "epoch": 26,
+    "training_loss": 0.0024042664907340493
+  },
+  {
+    "epoch": 27,
+    "training_loss": 0.0023136358076174344
+  },
+  {
+    "epoch": 28,
+    "training_loss": 0.0022109121470046894
+  },
+  {
+    "epoch": 29,
+    "training_loss": 0.0021726140539561
+  },
+  {
+    "epoch": 30,
+    "training_loss": 0.002105087342539004
+  }
+]

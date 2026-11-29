@@ -1,0 +1,1561 @@
+{
+  "engine": "xgboost_hierarchical",
+  "method": "TreeSHAP",
+  "samples": 10,
+  "sample_source": "V2 validation partition",
+  "all_additivity_checks_passed": true,
+  "results": [
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Analysis",
+      "binary_attack_score": 0.9097254872322083,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 0.9955582618713379,
+        "Backdoor": 1.8420083506498486e-05,
+        "DoS": 0.0002618272847030312,
+        "Exploits": 0.00044689065543934703,
+        "Fuzzers": 0.0033074074890464544,
+        "Generic": 0.0002956390380859375,
+        "Reconnaissance": 0.0001090562655008398,
+        "Shellcode": 1.120860360970255e-06,
+        "Worms": 1.3506084997061407e-06
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 2.310288429260254,
+        "additivity_error": 1.1920928955078125e-06,
+        "features": [
+          {
+            "feature": "ct_dst_sport_ltm",
+            "observed_value": 4,
+            "contribution": 1.7102360725402832,
+            "direction": "supports"
+          },
+          {
+            "feature": "sttl",
+            "observed_value": 62,
+            "contribution": 0.9230042695999146,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 7,
+            "contribution": -0.8856560587882996,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 800,
+            "contribution": -0.7283844351768494,
+            "direction": "opposes"
+          },
+          {
+            "feature": "response_body_len",
+            "observed_value": 132,
+            "contribution": -0.44962289929389954,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_flw_http_mthd",
+            "observed_value": 16,
+            "contribution": 0.44232431054115295,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 7,
+            "contribution": -0.24633871018886566,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sjit",
+            "observed_value": 666787.9454,
+            "contribution": 0.24378874897956848,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.061579,
+            "contribution": 0.21129284799098969,
+            "direction": "supports"
+          },
+          {
+            "feature": "sinpkt",
+            "observed_value": 6710.4128,
+            "contribution": -0.19054797291755676,
+            "direction": "opposes"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "Analysis",
+        "output_space": "raw class margin",
+        "base_value": -0.2842578887939453,
+        "raw_margin": 5.201111316680908,
+        "additivity_error": 2.86102294921875e-06,
+        "features": [
+          {
+            "feature": "ct_flw_http_mthd",
+            "observed_value": 16,
+            "contribution": 2.5497636795043945,
+            "direction": "supports"
+          },
+          {
+            "feature": "response_body_len",
+            "observed_value": 132,
+            "contribution": 2.405240774154663,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 80,
+            "contribution": 0.3610728979110718,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 7,
+            "contribution": 0.29651352763175964,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 7,
+            "contribution": 0.28484660387039185,
+            "direction": "supports"
+          },
+          {
+            "feature": "dmean",
+            "observed_value": 133,
+            "contribution": 0.25220999121665955,
+            "direction": "supports"
+          },
+          {
+            "feature": "sinpkt",
+            "observed_value": 6710.4128,
+            "contribution": -0.21095462143421173,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dtcpb",
+            "observed_value": 3075011977,
+            "contribution": -0.2029956430196762,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ackdat",
+            "observed_value": 0.080172,
+            "contribution": -0.17748601734638214,
+            "direction": "opposes"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "tcp",
+            "contribution": 0.17492645868696854,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Analysis",
+      "explanation_seconds": 0.1037077250002767
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "DoS",
+      "binary_attack_score": 0.9996316432952881,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 0.12055335938930511,
+        "Backdoor": 0.11029046773910522,
+        "DoS": 0.38591718673706055,
+        "Exploits": 0.24685968458652496,
+        "Fuzzers": 0.04006112739443779,
+        "Generic": 0.006010538898408413,
+        "Reconnaissance": 0.09028922021389008,
+        "Shellcode": 1.5086898201843724e-05,
+        "Worms": 3.2937405194388703e-06
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 7.906020641326904,
+        "additivity_error": 4.76837158203125e-07,
+        "features": [
+          {
+            "feature": "sbytes",
+            "observed_value": 200,
+            "contribution": 2.1110715866088867,
+            "direction": "supports"
+          },
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 1.689710021018982,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 100,
+            "contribution": 1.1220189332962036,
+            "direction": "supports"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "pim",
+            "contribution": 0.6097946972740829,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "observed_value": 2,
+            "contribution": 0.5290684700012207,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.0,
+            "contribution": 0.33412739634513855,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 6,
+            "contribution": -0.25632038712501526,
+            "direction": "opposes"
+          },
+          {
+            "feature": "state",
+            "observed_value": "int",
+            "contribution": 0.2124088564160047,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 6,
+            "contribution": -0.19338443875312805,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_state_ttl",
+            "observed_value": 2,
+            "contribution": 0.18604546785354614,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "DoS",
+        "output_space": "raw class margin",
+        "base_value": 0.6342667937278748,
+        "raw_margin": 1.5958930253982544,
+        "additivity_error": 3.5762786865234375e-07,
+        "features": [
+          {
+            "feature": "smean",
+            "observed_value": 100,
+            "contribution": 0.40778082609176636,
+            "direction": "supports"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 200,
+            "contribution": 0.2819380462169647,
+            "direction": "supports"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "pim",
+            "contribution": 0.1842526243563043,
+            "direction": "supports"
+          },
+          {
+            "feature": "djit",
+            "observed_value": 0.0,
+            "contribution": 0.10151205956935883,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 6,
+            "contribution": -0.045777879655361176,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 6,
+            "contribution": -0.04063121974468231,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_src_ltm",
+            "observed_value": 5,
+            "contribution": 0.03309768810868263,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.0,
+            "contribution": 0.02634296752512455,
+            "direction": "supports"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 0,
+            "contribution": -0.0248222928494215,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dinpkt",
+            "observed_value": 0.0,
+            "contribution": 0.02123608998954296,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Backdoor",
+      "explanation_seconds": 0.02711202800128376
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "DoS",
+      "binary_attack_score": 0.9997195601463318,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 0.12900006771087646,
+        "Backdoor": 0.11403447389602661,
+        "DoS": 0.3469233810901642,
+        "Exploits": 0.28911536931991577,
+        "Fuzzers": 0.04465235397219658,
+        "Generic": 0.01885089837014675,
+        "Reconnaissance": 0.057400718331336975,
+        "Shellcode": 1.9126284314552322e-05,
+        "Worms": 3.627774503911496e-06
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 8.179041862487793,
+        "additivity_error": 1.9073486328125e-06,
+        "features": [
+          {
+            "feature": "sbytes",
+            "observed_value": 200,
+            "contribution": 2.0850918292999268,
+            "direction": "supports"
+          },
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 1.7051950693130493,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 100,
+            "contribution": 1.0132677555084229,
+            "direction": "supports"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "pim",
+            "contribution": 0.5947748404332742,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "observed_value": 2,
+            "contribution": 0.5756682753562927,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.0,
+            "contribution": 0.33309823274612427,
+            "direction": "supports"
+          },
+          {
+            "feature": "state",
+            "observed_value": "int",
+            "contribution": 0.20852463533810806,
+            "direction": "supports"
+          },
+          {
+            "feature": "sload",
+            "observed_value": 100000000.0,
+            "contribution": 0.19987444579601288,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_state_ttl",
+            "observed_value": 2,
+            "contribution": 0.18767036497592926,
+            "direction": "supports"
+          },
+          {
+            "feature": "rate",
+            "observed_value": 125000.0003,
+            "contribution": 0.17798493802547455,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "DoS",
+        "output_space": "raw class margin",
+        "base_value": 0.6342667937278748,
+        "raw_margin": 1.5350393056869507,
+        "additivity_error": 1.1920928955078125e-07,
+        "features": [
+          {
+            "feature": "smean",
+            "observed_value": 100,
+            "contribution": 0.3955019414424896,
+            "direction": "supports"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 200,
+            "contribution": 0.2750038504600525,
+            "direction": "supports"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "pim",
+            "contribution": 0.1870038769088751,
+            "direction": "supports"
+          },
+          {
+            "feature": "djit",
+            "observed_value": 0.0,
+            "contribution": 0.10150619596242905,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 4,
+            "contribution": -0.06066000834107399,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 4,
+            "contribution": -0.031234830617904663,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 4,
+            "contribution": -0.030942687764763832,
+            "direction": "opposes"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.0,
+            "contribution": 0.026360705494880676,
+            "direction": "supports"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 0,
+            "contribution": -0.0244565661996603,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_src_ltm",
+            "observed_value": 4,
+            "contribution": 0.022509751841425896,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "DoS",
+      "explanation_seconds": 0.030210942997655366
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Exploits",
+      "binary_attack_score": 0.997730553150177,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 0.00018608554091770202,
+        "Backdoor": 0.000491136743221432,
+        "DoS": 0.058319736272096634,
+        "Exploits": 0.9371936917304993,
+        "Fuzzers": 0.0011948825558647513,
+        "Generic": 0.0009688411373645067,
+        "Reconnaissance": 0.001633030828088522,
+        "Shellcode": 9.789791874936782e-06,
+        "Worms": 2.7806711386801908e-06
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 6.0859293937683105,
+        "additivity_error": 3.337860107421875e-06,
+        "features": [
+          {
+            "feature": "sttl",
+            "observed_value": 62,
+            "contribution": 1.5828137397766113,
+            "direction": "supports"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 7024,
+            "contribution": 1.5153535604476929,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 1,
+            "contribution": 0.5856594443321228,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 1,
+            "contribution": 0.3605577349662781,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 1,
+            "contribution": 0.3553228974342346,
+            "direction": "supports"
+          },
+          {
+            "feature": "dload",
+            "observed_value": 22975.74219,
+            "contribution": 0.3325674533843994,
+            "direction": "supports"
+          },
+          {
+            "feature": "service",
+            "observed_value": "http",
+            "contribution": 0.3294599785629089,
+            "direction": "supports"
+          },
+          {
+            "feature": "sload",
+            "observed_value": 2511.375732,
+            "contribution": 0.22011572122573853,
+            "direction": "supports"
+          },
+          {
+            "feature": "dmean",
+            "observed_value": 502,
+            "contribution": 0.18819613754749298,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 79,
+            "contribution": 0.15600106120109558,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "Exploits",
+        "output_space": "raw class margin",
+        "base_value": 1.0641292333602905,
+        "raw_margin": 2.9518344402313232,
+        "additivity_error": 7.152557373046875e-07,
+        "features": [
+          {
+            "feature": "sttl",
+            "observed_value": 62,
+            "contribution": 0.928092896938324,
+            "direction": "supports"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 7024,
+            "contribution": 0.5579878687858582,
+            "direction": "supports"
+          },
+          {
+            "feature": "dmean",
+            "observed_value": 502,
+            "contribution": 0.24437986314296722,
+            "direction": "supports"
+          },
+          {
+            "feature": "dloss",
+            "observed_value": 4,
+            "contribution": 0.23752114176750183,
+            "direction": "supports"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "tcp",
+            "contribution": 0.14947996242790396,
+            "direction": "supports"
+          },
+          {
+            "feature": "dur",
+            "observed_value": 2.271265,
+            "contribution": -0.12870724499225616,
+            "direction": "opposes"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 79,
+            "contribution": -0.11358285695314407,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sinpkt",
+            "observed_value": 252.354556,
+            "contribution": -0.07775304466485977,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dinpkt",
+            "observed_value": 166.941148,
+            "contribution": -0.06335092335939407,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sload",
+            "observed_value": 2511.375732,
+            "contribution": 0.05958753451704979,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Exploits",
+      "explanation_seconds": 0.029919933003839105
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Fuzzers",
+      "binary_attack_score": 0.737697422504425,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 1.9340941435075365e-05,
+        "Backdoor": 1.4445344277191907e-05,
+        "DoS": 0.004209221340715885,
+        "Exploits": 0.007589079439640045,
+        "Fuzzers": 0.9880644679069519,
+        "Generic": 8.851023449096829e-05,
+        "Reconnaissance": 7.863511200412177e-06,
+        "Shellcode": 1.421224510522734e-06,
+        "Worms": 5.637619324261323e-06
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 1.0340349674224854,
+        "additivity_error": 7.152557373046875e-07,
+        "features": [
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 1.3553053140640259,
+            "direction": "supports"
+          },
+          {
+            "feature": "spkts",
+            "observed_value": 112,
+            "contribution": -0.8799989223480225,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 135649,
+            "contribution": -0.7175986766815186,
+            "direction": "opposes"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 1211,
+            "contribution": 0.2814290225505829,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "observed_value": 2,
+            "contribution": 0.26497790217399597,
+            "direction": "supports"
+          },
+          {
+            "feature": "sload",
+            "observed_value": 484293.9375,
+            "contribution": 0.2027483433485031,
+            "direction": "supports"
+          },
+          {
+            "feature": "sjit",
+            "observed_value": 2013.222208,
+            "contribution": -0.19484513998031616,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 1128,
+            "contribution": -0.1595134288072586,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_src_ltm",
+            "observed_value": 2,
+            "contribution": 0.12270962446928024,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.064972,
+            "contribution": -0.11888670176267624,
+            "direction": "opposes"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "Fuzzers",
+        "output_space": "raw class margin",
+        "base_value": 0.44245949387550354,
+        "raw_margin": 4.852766513824463,
+        "additivity_error": 9.5367431640625e-07,
+        "features": [
+          {
+            "feature": "sbytes",
+            "observed_value": 135649,
+            "contribution": 1.2108021974563599,
+            "direction": "supports"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 1128,
+            "contribution": 0.7631546258926392,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "observed_value": 2,
+            "contribution": 0.4793960452079773,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 2,
+            "contribution": 0.4656752943992615,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.064972,
+            "contribution": 0.4330826699733734,
+            "direction": "supports"
+          },
+          {
+            "feature": "service",
+            "observed_value": "-",
+            "contribution": 0.2560458818479674,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 2,
+            "contribution": 0.22763590514659882,
+            "direction": "supports"
+          },
+          {
+            "feature": "sloss",
+            "observed_value": 53,
+            "contribution": -0.18562257289886475,
+            "direction": "opposes"
+          },
+          {
+            "feature": "tcprtt",
+            "observed_value": 0.157854,
+            "contribution": 0.1814666986465454,
+            "direction": "supports"
+          },
+          {
+            "feature": "dmean",
+            "observed_value": 43,
+            "contribution": 0.1736220419406891,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Fuzzers",
+      "explanation_seconds": 0.028739433000737336
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Generic",
+      "binary_attack_score": 0.9999938011169434,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 8.294682629639283e-07,
+        "Backdoor": 3.3188428005814785e-07,
+        "DoS": 1.626904918339278e-06,
+        "Exploits": 2.148196472262498e-06,
+        "Fuzzers": 1.1716624612745363e-06,
+        "Generic": 0.999992847442627,
+        "Reconnaissance": 9.821832236411865e-07,
+        "Shellcode": 1.1010188671889409e-07,
+        "Worms": 9.459995453653391e-09
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 11.996843338012695,
+        "additivity_error": 7.62939453125e-06,
+        "features": [
+          {
+            "feature": "ct_dst_sport_ltm",
+            "observed_value": 24,
+            "contribution": 3.0069077014923096,
+            "direction": "supports"
+          },
+          {
+            "feature": "service",
+            "observed_value": "dns",
+            "contribution": 2.6174460910442576,
+            "direction": "supports"
+          },
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 1.7736073732376099,
+            "direction": "supports"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 114,
+            "contribution": 1.0548487901687622,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_src_ltm",
+            "observed_value": 36,
+            "contribution": 0.9732055068016052,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 38,
+            "contribution": -0.7039148807525635,
+            "direction": "opposes"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 57,
+            "contribution": 0.4982492923736572,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_state_ttl",
+            "observed_value": 2,
+            "contribution": 0.41076043248176575,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "observed_value": 36,
+            "contribution": 0.32549697160720825,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_ltm",
+            "observed_value": 36,
+            "contribution": 0.26640239357948303,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "Generic",
+        "output_space": "raw class margin",
+        "base_value": -0.2221282720565796,
+        "raw_margin": 9.177567481994629,
+        "additivity_error": 5.7220458984375e-06,
+        "features": [
+          {
+            "feature": "service",
+            "observed_value": "dns",
+            "contribution": 5.279555841345541,
+            "direction": "supports"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 114,
+            "contribution": 1.2357840538024902,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 38,
+            "contribution": 1.12624192237854,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 38,
+            "contribution": 0.5340513586997986,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_ltm",
+            "observed_value": 36,
+            "contribution": 0.463582307100296,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 57,
+            "contribution": 0.4265373647212982,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_src_ltm",
+            "observed_value": 36,
+            "contribution": -0.3737303614616394,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sload",
+            "observed_value": 45600000.0,
+            "contribution": 0.2711664140224457,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "observed_value": 24,
+            "contribution": 0.23384110629558563,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 38,
+            "contribution": 0.11044052243232727,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Generic",
+      "explanation_seconds": 0.030618004995631054
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Normal",
+      "binary_attack_score": 1.5050087313284166e-05,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 0.0003250010486226529,
+        "Backdoor": 0.0011299846228212118,
+        "DoS": 0.16803154349327087,
+        "Exploits": 0.8270871043205261,
+        "Fuzzers": 0.0007564338156953454,
+        "Generic": 0.0009782761335372925,
+        "Reconnaissance": 0.0016659003449603915,
+        "Shellcode": 1.9599827282945625e-05,
+        "Worms": 6.096111974329688e-06
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": -11.104111671447754,
+        "additivity_error": 2.86102294921875e-06,
+        "features": [
+          {
+            "feature": "sttl",
+            "observed_value": 31,
+            "contribution": -9.344172477722168,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_state_ttl",
+            "observed_value": 0,
+            "contribution": -2.27000093460083,
+            "direction": "opposes"
+          },
+          {
+            "feature": "service",
+            "observed_value": "dns",
+            "contribution": 1.0009184433679366,
+            "direction": "supports"
+          },
+          {
+            "feature": "dload",
+            "observed_value": 629531.375,
+            "contribution": -0.4733431339263916,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dmean",
+            "observed_value": 89,
+            "contribution": 0.2134167104959488,
+            "direction": "supports"
+          },
+          {
+            "feature": "dur",
+            "observed_value": 0.001131,
+            "contribution": -0.20239809155464172,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dttl",
+            "observed_value": 29,
+            "contribution": -0.1929667741060257,
+            "direction": "opposes"
+          },
+          {
+            "feature": "rate",
+            "observed_value": 2652.5199,
+            "contribution": -0.13609318435192108,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sinpkt",
+            "observed_value": 0.002,
+            "contribution": -0.12575289607048035,
+            "direction": "opposes"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 2,
+            "contribution": 0.12240739166736603,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": null,
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Normal",
+      "explanation_seconds": 0.00970528199832188
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Reconnaissance",
+      "binary_attack_score": 0.9983488321304321,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 6.521133400383405e-06,
+        "Backdoor": 6.570058030774817e-05,
+        "DoS": 0.0002839633380062878,
+        "Exploits": 0.0002628968213684857,
+        "Fuzzers": 6.96023489581421e-05,
+        "Generic": 3.3762720704544336e-05,
+        "Reconnaissance": 0.9991846680641174,
+        "Shellcode": 9.283221152145416e-05,
+        "Worms": 9.700996628225766e-08
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 6.404593467712402,
+        "additivity_error": 1.9073486328125e-06,
+        "features": [
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 1.6907602548599243,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 1,
+            "contribution": 0.8701481819152832,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 1,
+            "contribution": 0.6184038519859314,
+            "direction": "supports"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 564,
+            "contribution": 0.6075409054756165,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 56,
+            "contribution": 0.436016321182251,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.006426,
+            "contribution": 0.3769279420375824,
+            "direction": "supports"
+          },
+          {
+            "feature": "tcprtt",
+            "observed_value": 0.052478,
+            "contribution": 0.34908613562583923,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 1,
+            "contribution": 0.330867201089859,
+            "direction": "supports"
+          },
+          {
+            "feature": "djit",
+            "observed_value": 142.540141,
+            "contribution": 0.11237148195505142,
+            "direction": "supports"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "tcp",
+            "contribution": 0.10863255666754412,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "Reconnaissance",
+        "output_space": "raw class margin",
+        "base_value": 0.32512715458869934,
+        "raw_margin": 6.757349014282227,
+        "additivity_error": 5.7220458984375e-06,
+        "features": [
+          {
+            "feature": "sbytes",
+            "observed_value": 564,
+            "contribution": 2.1184587478637695,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 56,
+            "contribution": 1.7367913722991943,
+            "direction": "supports"
+          },
+          {
+            "feature": "sjit",
+            "observed_value": 5445.204051,
+            "contribution": 0.8834459781646729,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 1,
+            "contribution": 0.6249854564666748,
+            "direction": "supports"
+          },
+          {
+            "feature": "service",
+            "observed_value": "-",
+            "contribution": -0.2763928849306012,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 354,
+            "contribution": 0.26005199551582336,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.006426,
+            "contribution": 0.1817774921655655,
+            "direction": "supports"
+          },
+          {
+            "feature": "dmean",
+            "observed_value": 44,
+            "contribution": 0.1555526852607727,
+            "direction": "supports"
+          },
+          {
+            "feature": "djit",
+            "observed_value": 142.540141,
+            "contribution": 0.1501084417104721,
+            "direction": "supports"
+          },
+          {
+            "feature": "dpkts",
+            "observed_value": 8,
+            "contribution": 0.11700654774904251,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Reconnaissance",
+      "explanation_seconds": 0.02768872100568842
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Shellcode",
+      "binary_attack_score": 0.995639443397522,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 0.0004979434888809919,
+        "Backdoor": 0.001847395789809525,
+        "DoS": 0.03122437745332718,
+        "Exploits": 0.3265136778354645,
+        "Fuzzers": 0.001237525255419314,
+        "Generic": 0.0011859922669827938,
+        "Reconnaissance": 0.0036374139599502087,
+        "Shellcode": 0.6338199377059937,
+        "Worms": 3.57585413439665e-05
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 5.430778503417969,
+        "additivity_error": 2.86102294921875e-06,
+        "features": [
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 1.6543697118759155,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 1,
+            "contribution": 0.8047376275062561,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 1,
+            "contribution": 0.4303024709224701,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 113,
+            "contribution": 0.39756178855895996,
+            "direction": "supports"
+          },
+          {
+            "feature": "tcprtt",
+            "observed_value": 0.056937,
+            "contribution": 0.26521027088165283,
+            "direction": "supports"
+          },
+          {
+            "feature": "dload",
+            "observed_value": 9878.449219,
+            "contribution": 0.22986184060573578,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.011034,
+            "contribution": 0.22549420595169067,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 2,
+            "contribution": 0.2171679586172104,
+            "direction": "supports"
+          },
+          {
+            "feature": "dinpkt",
+            "observed_value": 34.072398,
+            "contribution": 0.11490241438150406,
+            "direction": "supports"
+          },
+          {
+            "feature": "dur",
+            "observed_value": 0.181405,
+            "contribution": 0.11004259437322617,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "Shellcode",
+        "output_space": "raw class margin",
+        "base_value": -0.9418448209762573,
+        "raw_margin": 2.7277016639709473,
+        "additivity_error": 9.5367431640625e-07,
+        "features": [
+          {
+            "feature": "smean",
+            "observed_value": 113,
+            "contribution": 1.0816996097564697,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 1,
+            "contribution": 1.0191057920455933,
+            "direction": "supports"
+          },
+          {
+            "feature": "service",
+            "observed_value": "-",
+            "contribution": 0.6505117139458889,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "observed_value": 1,
+            "contribution": 0.49768051505088806,
+            "direction": "supports"
+          },
+          {
+            "feature": "spkts",
+            "observed_value": 10,
+            "contribution": 0.2687867283821106,
+            "direction": "supports"
+          },
+          {
+            "feature": "sinpkt",
+            "observed_value": 18.336444,
+            "contribution": 0.21568910777568817,
+            "direction": "supports"
+          },
+          {
+            "feature": "ackdat",
+            "observed_value": 0.045903,
+            "contribution": -0.19621868431568146,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dload",
+            "observed_value": 9878.449219,
+            "contribution": 0.1890837550163269,
+            "direction": "supports"
+          },
+          {
+            "feature": "proto",
+            "observed_value": "tcp",
+            "contribution": -0.17303493473445997,
+            "direction": "opposes"
+          },
+          {
+            "feature": "sload",
+            "observed_value": 44938.125,
+            "contribution": 0.162284255027771,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Shellcode",
+      "explanation_seconds": 0.03033200400386704
+    },
+    {
+      "model": "xgboost_hierarchical",
+      "prediction": "Worms",
+      "binary_attack_score": 0.9973358511924744,
+      "decision_threshold": 0.5,
+      "conditional_attack_scores": {
+        "Analysis": 1.9217864974052645e-05,
+        "Backdoor": 0.0004227634344715625,
+        "DoS": 0.0007023726357147098,
+        "Exploits": 0.005819992627948523,
+        "Fuzzers": 0.00018547670333646238,
+        "Generic": 6.280536763370037e-05,
+        "Reconnaissance": 0.0001909388811327517,
+        "Shellcode": 3.3425721994717605e-06,
+        "Worms": 0.9925931096076965
+      },
+      "binary_explanation": {
+        "output_space": "raw attack log-odds",
+        "base_value": 0.7799568772315979,
+        "raw_margin": 5.925200462341309,
+        "additivity_error": 1.430511474609375e-06,
+        "features": [
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 1.6496329307556152,
+            "direction": "supports"
+          },
+          {
+            "feature": "service",
+            "observed_value": "http",
+            "contribution": 0.9610178553309652,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_dst",
+            "observed_value": 1,
+            "contribution": 0.7064676284790039,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 130,
+            "contribution": 0.39546865224838257,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_srv_src",
+            "observed_value": 1,
+            "contribution": 0.3935645520687103,
+            "direction": "supports"
+          },
+          {
+            "feature": "trans_depth",
+            "observed_value": 1,
+            "contribution": 0.30423229932785034,
+            "direction": "supports"
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "observed_value": 1,
+            "contribution": 0.2681187391281128,
+            "direction": "supports"
+          },
+          {
+            "feature": "dtcpb",
+            "observed_value": 854448978,
+            "contribution": 0.1784580498933792,
+            "direction": "supports"
+          },
+          {
+            "feature": "stcpb",
+            "observed_value": 4039653977,
+            "contribution": -0.1613864004611969,
+            "direction": "opposes"
+          },
+          {
+            "feature": "dbytes",
+            "observed_value": 268,
+            "contribution": 0.1347903311252594,
+            "direction": "supports"
+          }
+        ]
+      },
+      "category_explanation": {
+        "category": "Worms",
+        "output_space": "raw class margin",
+        "base_value": -1.5210026502609253,
+        "raw_margin": 6.090091705322266,
+        "additivity_error": 9.5367431640625e-07,
+        "features": [
+          {
+            "feature": "service",
+            "observed_value": "http",
+            "contribution": 3.2147591821849346,
+            "direction": "supports"
+          },
+          {
+            "feature": "sbytes",
+            "observed_value": 1302,
+            "contribution": 2.7390692234039307,
+            "direction": "supports"
+          },
+          {
+            "feature": "smean",
+            "observed_value": 130,
+            "contribution": 0.9481196999549866,
+            "direction": "supports"
+          },
+          {
+            "feature": "stcpb",
+            "observed_value": 4039653977,
+            "contribution": 0.5400645136833191,
+            "direction": "supports"
+          },
+          {
+            "feature": "synack",
+            "observed_value": 0.061931,
+            "contribution": 0.32018226385116577,
+            "direction": "supports"
+          },
+          {
+            "feature": "dload",
+            "observed_value": 1854.475464,
+            "contribution": 0.2775062620639801,
+            "direction": "supports"
+          },
+          {
+            "feature": "ackdat",
+            "observed_value": 0.120949,
+            "contribution": -0.26475149393081665,
+            "direction": "opposes"
+          },
+          {
+            "feature": "tcprtt",
+            "observed_value": 0.18288,
+            "contribution": 0.22728820145130157,
+            "direction": "supports"
+          },
+          {
+            "feature": "sttl",
+            "observed_value": 254,
+            "contribution": 0.17832016944885254,
+            "direction": "supports"
+          },
+          {
+            "feature": "dinpkt",
+            "observed_value": 180.875,
+            "contribution": 0.16415506601333618,
+            "direction": "supports"
+          }
+        ]
+      },
+      "limitations": [
+        "Feature contributions explain model behavior.",
+        "They do not establish attack causation.",
+        "Model scores are not calibrated probabilities.",
+        "Predictions require human review."
+      ],
+      "actual_class": "Worms",
+      "explanation_seconds": 0.03005676100292476
+    }
+  ]
+}

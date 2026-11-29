@@ -1,0 +1,2369 @@
+{
+  "samples": 10,
+  "source": "V2 validation partition",
+  "integrated_analysis": "passed",
+  "invalid_input_tests": 4,
+  "results": [
+    {
+      "prediction": "Analysis",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Analysis",
+        "binary_attack_score": 0.9097254872322083,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 0.9955582618713379,
+          "Backdoor": 1.8420083506498486e-05,
+          "DoS": 0.0002618272847030312,
+          "Exploits": 0.00044689065543934703,
+          "Fuzzers": 0.0033074074890464544,
+          "Generic": 0.0002956390380859375,
+          "Reconnaissance": 0.0001090562655008398,
+          "Shellcode": 1.120860360970255e-06,
+          "Worms": 1.3506084997061407e-06
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 2.310288429260254,
+          "additivity_error": 1.1920928955078125e-06,
+          "features": [
+            {
+              "feature": "ct_dst_sport_ltm",
+              "observed_value": 4.0,
+              "contribution": 1.7102360725402832,
+              "direction": "supports"
+            },
+            {
+              "feature": "sttl",
+              "observed_value": 62.0,
+              "contribution": 0.9230042695999146,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 7.0,
+              "contribution": -0.8856560587882996,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 800.0,
+              "contribution": -0.7283844351768494,
+              "direction": "opposes"
+            },
+            {
+              "feature": "response_body_len",
+              "observed_value": 132.0,
+              "contribution": -0.44962289929389954,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_flw_http_mthd",
+              "observed_value": 16.0,
+              "contribution": 0.44232431054115295,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 7.0,
+              "contribution": -0.24633871018886566,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sjit",
+              "observed_value": 666787.9454,
+              "contribution": 0.24378874897956848,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.061579,
+              "contribution": 0.21129284799098969,
+              "direction": "supports"
+            },
+            {
+              "feature": "sinpkt",
+              "observed_value": 6710.4128,
+              "contribution": -0.19054797291755676,
+              "direction": "opposes"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "Analysis",
+          "output_space": "raw class margin",
+          "base_value": -0.2842578887939453,
+          "raw_margin": 5.201111316680908,
+          "additivity_error": 2.86102294921875e-06,
+          "features": [
+            {
+              "feature": "ct_flw_http_mthd",
+              "observed_value": 16.0,
+              "contribution": 2.5497636795043945,
+              "direction": "supports"
+            },
+            {
+              "feature": "response_body_len",
+              "observed_value": 132.0,
+              "contribution": 2.405240774154663,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 80.0,
+              "contribution": 0.3610728979110718,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 7.0,
+              "contribution": 0.29651352763175964,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 7.0,
+              "contribution": 0.28484660387039185,
+              "direction": "supports"
+            },
+            {
+              "feature": "dmean",
+              "observed_value": 133.0,
+              "contribution": 0.25220999121665955,
+              "direction": "supports"
+            },
+            {
+              "feature": "sinpkt",
+              "observed_value": 6710.4128,
+              "contribution": -0.21095462143421173,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dtcpb",
+              "observed_value": 3075011977.0,
+              "contribution": -0.2029956430196762,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ackdat",
+              "observed_value": 0.080172,
+              "contribution": -0.17748601734638214,
+              "direction": "opposes"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "tcp",
+              "contribution": 0.17492645868696854,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Analysis",
+        "model_score": 0.9704809188842773,
+        "class_scores": {
+          "Analysis": 0.9704809188842773,
+          "Backdoor": 7.165238002926344e-07,
+          "DoS": 0.00024947349447757006,
+          "Exploits": 0.005514161195605993,
+          "Fuzzers": 0.0012646270915865898,
+          "Generic": 0.00015940605953801423,
+          "Normal": 0.021675433963537216,
+          "Reconnaissance": 0.0006528328522108495,
+          "Shellcode": 2.3489215550398512e-07,
+          "Worms": 2.1346515950426692e-06
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.4085593819618225,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 73.68996974373894,
+        "flagged": true,
+        "top_reconstruction_errors": [
+          {
+            "feature": "dur",
+            "encoded_squared_error": 21.645912170410156
+          },
+          {
+            "feature": "ct_flw_http_mthd",
+            "encoded_squared_error": 15.560855865478516
+          },
+          {
+            "feature": "trans_depth",
+            "encoded_squared_error": 14.815980911254883
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 8.147505341854412
+          },
+          {
+            "feature": "ct_src_ltm",
+            "encoded_squared_error": 3.5742928981781006
+          },
+          {
+            "feature": "dtcpb",
+            "encoded_squared_error": 2.9408326148986816
+          },
+          {
+            "feature": "proto",
+            "encoded_squared_error": 1.8572618226104964
+          },
+          {
+            "feature": "dinpkt",
+            "encoded_squared_error": 1.7519265413284302
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion.",
+          "Reconstruction error exceeds anomaly threshold."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 582.3330230050487
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Analysis"
+    },
+    {
+      "prediction": "DoS",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "DoS",
+        "binary_attack_score": 0.9996316432952881,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 0.12055335938930511,
+          "Backdoor": 0.11029046773910522,
+          "DoS": 0.38591718673706055,
+          "Exploits": 0.24685968458652496,
+          "Fuzzers": 0.04006112739443779,
+          "Generic": 0.006010538898408413,
+          "Reconnaissance": 0.09028922021389008,
+          "Shellcode": 1.5086898201843724e-05,
+          "Worms": 3.2937405194388703e-06
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 7.906020641326904,
+          "additivity_error": 4.76837158203125e-07,
+          "features": [
+            {
+              "feature": "sbytes",
+              "observed_value": 200.0,
+              "contribution": 2.1110715866088867,
+              "direction": "supports"
+            },
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 1.689710021018982,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 100.0,
+              "contribution": 1.1220189332962036,
+              "direction": "supports"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "pim",
+              "contribution": 0.6097946972740829,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_sport_ltm",
+              "observed_value": 2.0,
+              "contribution": 0.5290684700012207,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.0,
+              "contribution": 0.33412739634513855,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 6.0,
+              "contribution": -0.25632038712501526,
+              "direction": "opposes"
+            },
+            {
+              "feature": "state",
+              "observed_value": "int",
+              "contribution": 0.2124088564160047,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 6.0,
+              "contribution": -0.19338443875312805,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_state_ttl",
+              "observed_value": 2.0,
+              "contribution": 0.18604546785354614,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "DoS",
+          "output_space": "raw class margin",
+          "base_value": 0.6342667937278748,
+          "raw_margin": 1.5958930253982544,
+          "additivity_error": 3.5762786865234375e-07,
+          "features": [
+            {
+              "feature": "smean",
+              "observed_value": 100.0,
+              "contribution": 0.40778082609176636,
+              "direction": "supports"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 200.0,
+              "contribution": 0.2819380462169647,
+              "direction": "supports"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "pim",
+              "contribution": 0.1842526243563043,
+              "direction": "supports"
+            },
+            {
+              "feature": "djit",
+              "observed_value": 0.0,
+              "contribution": 0.10151205956935883,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 6.0,
+              "contribution": -0.045777879655361176,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 6.0,
+              "contribution": -0.04063121974468231,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_src_ltm",
+              "observed_value": 5.0,
+              "contribution": 0.03309768810868263,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.0,
+              "contribution": 0.02634296752512455,
+              "direction": "supports"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 0.0,
+              "contribution": -0.0248222928494215,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dinpkt",
+              "observed_value": 0.0,
+              "contribution": 0.02123608998954296,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Backdoor",
+        "model_score": 0.9996001124382019,
+        "class_scores": {
+          "Analysis": 2.8908786475767556e-07,
+          "Backdoor": 0.9996001124382019,
+          "DoS": 1.013094970403472e-05,
+          "Exploits": 0.00026267924113199115,
+          "Fuzzers": 1.9138582501909696e-05,
+          "Generic": 3.670560545288026e-05,
+          "Normal": 4.1606785089243203e-05,
+          "Reconnaissance": 2.9262420866871253e-05,
+          "Shellcode": 1.2420750294950267e-07,
+          "Worms": 9.83644632412961e-09
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.039592236280441284,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 7.141068893298134,
+        "flagged": true,
+        "top_reconstruction_errors": [
+          {
+            "feature": "proto",
+            "encoded_squared_error": 5.297407325283375
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "encoded_squared_error": 0.8272032737731934
+          },
+          {
+            "feature": "ct_src_ltm",
+            "encoded_squared_error": 0.3335888385772705
+          },
+          {
+            "feature": "state",
+            "encoded_squared_error": 0.2610786725695675
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 0.19666996287299554
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "encoded_squared_error": 0.16741086542606354
+          },
+          {
+            "feature": "sload",
+            "encoded_squared_error": 0.08291879296302795
+          },
+          {
+            "feature": "ct_srv_src",
+            "encoded_squared_error": 0.07613401859998703
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": false,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion.",
+          "Classifiers disagree on attack category.",
+          "Reconstruction error exceeds anomaly threshold."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 35.26850400521653
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Backdoor"
+    },
+    {
+      "prediction": "DoS",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "DoS",
+        "binary_attack_score": 0.9997195601463318,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 0.12900006771087646,
+          "Backdoor": 0.11403447389602661,
+          "DoS": 0.3469233810901642,
+          "Exploits": 0.28911536931991577,
+          "Fuzzers": 0.04465235397219658,
+          "Generic": 0.01885089837014675,
+          "Reconnaissance": 0.057400718331336975,
+          "Shellcode": 1.9126284314552322e-05,
+          "Worms": 3.627774503911496e-06
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 8.179041862487793,
+          "additivity_error": 1.9073486328125e-06,
+          "features": [
+            {
+              "feature": "sbytes",
+              "observed_value": 200.0,
+              "contribution": 2.0850918292999268,
+              "direction": "supports"
+            },
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 1.7051950693130493,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 100.0,
+              "contribution": 1.0132677555084229,
+              "direction": "supports"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "pim",
+              "contribution": 0.5947748404332742,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_sport_ltm",
+              "observed_value": 2.0,
+              "contribution": 0.5756682753562927,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.0,
+              "contribution": 0.33309823274612427,
+              "direction": "supports"
+            },
+            {
+              "feature": "state",
+              "observed_value": "int",
+              "contribution": 0.20852463533810806,
+              "direction": "supports"
+            },
+            {
+              "feature": "sload",
+              "observed_value": 100000000.0,
+              "contribution": 0.19987444579601288,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_state_ttl",
+              "observed_value": 2.0,
+              "contribution": 0.18767036497592926,
+              "direction": "supports"
+            },
+            {
+              "feature": "rate",
+              "observed_value": 125000.0003,
+              "contribution": 0.17798493802547455,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "DoS",
+          "output_space": "raw class margin",
+          "base_value": 0.6342667937278748,
+          "raw_margin": 1.5350393056869507,
+          "additivity_error": 1.1920928955078125e-07,
+          "features": [
+            {
+              "feature": "smean",
+              "observed_value": 100.0,
+              "contribution": 0.3955019414424896,
+              "direction": "supports"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 200.0,
+              "contribution": 0.2750038504600525,
+              "direction": "supports"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "pim",
+              "contribution": 0.1870038769088751,
+              "direction": "supports"
+            },
+            {
+              "feature": "djit",
+              "observed_value": 0.0,
+              "contribution": 0.10150619596242905,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 4.0,
+              "contribution": -0.06066000834107399,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 4.0,
+              "contribution": -0.031234830617904663,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 4.0,
+              "contribution": -0.030942687764763832,
+              "direction": "opposes"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.0,
+              "contribution": 0.026360705494880676,
+              "direction": "supports"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 0.0,
+              "contribution": -0.0244565661996603,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_src_ltm",
+              "observed_value": 4.0,
+              "contribution": 0.022509751841425896,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Backdoor",
+        "model_score": 0.9997170567512512,
+        "class_scores": {
+          "Analysis": 2.500744074040995e-07,
+          "Backdoor": 0.9997170567512512,
+          "DoS": 1.0477057912794407e-05,
+          "Exploits": 0.00020602908625733107,
+          "Fuzzers": 1.0182991900364868e-05,
+          "Generic": 1.9647333829198033e-05,
+          "Normal": 2.3720620447420515e-05,
+          "Reconnaissance": 1.2572158084367402e-05,
+          "Shellcode": 9.738803896652826e-08,
+          "Worms": 9.456467608970343e-09
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.03672657534480095,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 6.624202858722813,
+        "flagged": true,
+        "top_reconstruction_errors": [
+          {
+            "feature": "proto",
+            "encoded_squared_error": 5.169256180239694
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "encoded_squared_error": 0.42580071091651917
+          },
+          {
+            "feature": "ct_src_ltm",
+            "encoded_squared_error": 0.28407609462738037
+          },
+          {
+            "feature": "state",
+            "encoded_squared_error": 0.22347940648239728
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 0.1977557446598439
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "encoded_squared_error": 0.1707267463207245
+          },
+          {
+            "feature": "ct_srv_src",
+            "encoded_squared_error": 0.14767496287822723
+          },
+          {
+            "feature": "sload",
+            "encoded_squared_error": 0.08437413722276688
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": false,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion.",
+          "Classifiers disagree on attack category.",
+          "Reconstruction error exceeds anomaly threshold."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 34.40137000143295
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "DoS"
+    },
+    {
+      "prediction": "Exploits",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Exploits",
+        "binary_attack_score": 0.997730553150177,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 0.00018608554091770202,
+          "Backdoor": 0.000491136743221432,
+          "DoS": 0.058319736272096634,
+          "Exploits": 0.9371936917304993,
+          "Fuzzers": 0.0011948825558647513,
+          "Generic": 0.0009688411373645067,
+          "Reconnaissance": 0.001633030828088522,
+          "Shellcode": 9.789791874936782e-06,
+          "Worms": 2.7806711386801908e-06
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 6.0859293937683105,
+          "additivity_error": 3.337860107421875e-06,
+          "features": [
+            {
+              "feature": "sttl",
+              "observed_value": 62.0,
+              "contribution": 1.5828137397766113,
+              "direction": "supports"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 7024.0,
+              "contribution": 1.5153535604476929,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 1.0,
+              "contribution": 0.5856594443321228,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 1.0,
+              "contribution": 0.3605577349662781,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 1.0,
+              "contribution": 0.3553228974342346,
+              "direction": "supports"
+            },
+            {
+              "feature": "dload",
+              "observed_value": 22975.74219,
+              "contribution": 0.3325674533843994,
+              "direction": "supports"
+            },
+            {
+              "feature": "service",
+              "observed_value": "http",
+              "contribution": 0.3294599785629089,
+              "direction": "supports"
+            },
+            {
+              "feature": "sload",
+              "observed_value": 2511.375732,
+              "contribution": 0.22011572122573853,
+              "direction": "supports"
+            },
+            {
+              "feature": "dmean",
+              "observed_value": 502.0,
+              "contribution": 0.18819613754749298,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 79.0,
+              "contribution": 0.15600106120109558,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "Exploits",
+          "output_space": "raw class margin",
+          "base_value": 1.0641292333602905,
+          "raw_margin": 2.9518344402313232,
+          "additivity_error": 7.152557373046875e-07,
+          "features": [
+            {
+              "feature": "sttl",
+              "observed_value": 62.0,
+              "contribution": 0.928092896938324,
+              "direction": "supports"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 7024.0,
+              "contribution": 0.5579878687858582,
+              "direction": "supports"
+            },
+            {
+              "feature": "dmean",
+              "observed_value": 502.0,
+              "contribution": 0.24437986314296722,
+              "direction": "supports"
+            },
+            {
+              "feature": "dloss",
+              "observed_value": 4.0,
+              "contribution": 0.23752114176750183,
+              "direction": "supports"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "tcp",
+              "contribution": 0.14947996242790396,
+              "direction": "supports"
+            },
+            {
+              "feature": "dur",
+              "observed_value": 2.271265,
+              "contribution": -0.12870724499225616,
+              "direction": "opposes"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 79.0,
+              "contribution": -0.11358285695314407,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sinpkt",
+              "observed_value": 252.354556,
+              "contribution": -0.07775304466485977,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dinpkt",
+              "observed_value": 166.941148,
+              "contribution": -0.06335092335939407,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sload",
+              "observed_value": 2511.375732,
+              "contribution": 0.05958753451704979,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Exploits",
+        "model_score": 0.95548415184021,
+        "class_scores": {
+          "Analysis": 1.1763945622078609e-06,
+          "Backdoor": 1.782394498661688e-08,
+          "DoS": 0.043389465659856796,
+          "Exploits": 0.95548415184021,
+          "Fuzzers": 3.6326362078398233e-06,
+          "Generic": 0.0004901628126390278,
+          "Normal": 0.00058720976812765,
+          "Reconnaissance": 4.280269058654085e-05,
+          "Shellcode": 2.250390762625898e-09,
+          "Worms": 1.3245772834125091e-06
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.0475558340549469,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 8.577426262542104,
+        "flagged": true,
+        "top_reconstruction_errors": [
+          {
+            "feature": "djit",
+            "encoded_squared_error": 3.459333658218384
+          },
+          {
+            "feature": "trans_depth",
+            "encoded_squared_error": 1.251658320426941
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 0.452405023732922
+          },
+          {
+            "feature": "dmean",
+            "encoded_squared_error": 0.3881481885910034
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "encoded_squared_error": 0.3587784171104431
+          },
+          {
+            "feature": "ct_dst_ltm",
+            "encoded_squared_error": 0.32319459319114685
+          },
+          {
+            "feature": "ct_srv_src",
+            "encoded_squared_error": 0.29120832681655884
+          },
+          {
+            "feature": "dur",
+            "encoded_squared_error": 0.28439685702323914
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion.",
+          "Reconstruction error exceeds anomaly threshold."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 36.04375400027493
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Exploits"
+    },
+    {
+      "prediction": "Fuzzers",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Fuzzers",
+        "binary_attack_score": 0.737697422504425,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 1.9340941435075365e-05,
+          "Backdoor": 1.4445344277191907e-05,
+          "DoS": 0.004209221340715885,
+          "Exploits": 0.007589079439640045,
+          "Fuzzers": 0.9880644679069519,
+          "Generic": 8.851023449096829e-05,
+          "Reconnaissance": 7.863511200412177e-06,
+          "Shellcode": 1.421224510522734e-06,
+          "Worms": 5.637619324261323e-06
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 1.0340349674224854,
+          "additivity_error": 7.152557373046875e-07,
+          "features": [
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 1.3553053140640259,
+              "direction": "supports"
+            },
+            {
+              "feature": "spkts",
+              "observed_value": 112.0,
+              "contribution": -0.8799989223480225,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 135649.0,
+              "contribution": -0.7175986766815186,
+              "direction": "opposes"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 1211.0,
+              "contribution": 0.2814290225505829,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_sport_ltm",
+              "observed_value": 2.0,
+              "contribution": 0.26497790217399597,
+              "direction": "supports"
+            },
+            {
+              "feature": "sload",
+              "observed_value": 484293.9375,
+              "contribution": 0.2027483433485031,
+              "direction": "supports"
+            },
+            {
+              "feature": "sjit",
+              "observed_value": 2013.222208,
+              "contribution": -0.19484513998031616,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 1128.0,
+              "contribution": -0.1595134288072586,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_src_ltm",
+              "observed_value": 2.0,
+              "contribution": 0.12270962446928024,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.064972,
+              "contribution": -0.11888670176267624,
+              "direction": "opposes"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "Fuzzers",
+          "output_space": "raw class margin",
+          "base_value": 0.44245949387550354,
+          "raw_margin": 4.852766513824463,
+          "additivity_error": 9.5367431640625e-07,
+          "features": [
+            {
+              "feature": "sbytes",
+              "observed_value": 135649.0,
+              "contribution": 1.2108021974563599,
+              "direction": "supports"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 1128.0,
+              "contribution": 0.7631546258926392,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_src_dport_ltm",
+              "observed_value": 2.0,
+              "contribution": 0.4793960452079773,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 2.0,
+              "contribution": 0.4656752943992615,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.064972,
+              "contribution": 0.4330826699733734,
+              "direction": "supports"
+            },
+            {
+              "feature": "service",
+              "observed_value": "-",
+              "contribution": 0.2560458818479674,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 2.0,
+              "contribution": 0.22763590514659882,
+              "direction": "supports"
+            },
+            {
+              "feature": "sloss",
+              "observed_value": 53.0,
+              "contribution": -0.18562257289886475,
+              "direction": "opposes"
+            },
+            {
+              "feature": "tcprtt",
+              "observed_value": 0.157854,
+              "contribution": 0.1814666986465454,
+              "direction": "supports"
+            },
+            {
+              "feature": "dmean",
+              "observed_value": 43.0,
+              "contribution": 0.1736220419406891,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Fuzzers",
+        "model_score": 0.8023879528045654,
+        "class_scores": {
+          "Analysis": 2.64326899923617e-06,
+          "Backdoor": 6.105329930505832e-08,
+          "DoS": 0.003588777733966708,
+          "Exploits": 0.018757767975330353,
+          "Fuzzers": 0.8023879528045654,
+          "Generic": 0.0013942028163000941,
+          "Normal": 0.17381204664707184,
+          "Reconnaissance": 4.9716923967935145e-05,
+          "Shellcode": 4.422625352162868e-06,
+          "Worms": 2.414549726381665e-06
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.007839160040020943,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 1.4139131095010573,
+        "flagged": true,
+        "top_reconstruction_errors": [
+          {
+            "feature": "ct_dst_sport_ltm",
+            "encoded_squared_error": 0.22024092078208923
+          },
+          {
+            "feature": "synack",
+            "encoded_squared_error": 0.21428152918815613
+          },
+          {
+            "feature": "ct_src_ltm",
+            "encoded_squared_error": 0.11910753697156906
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 0.1078548490004323
+          },
+          {
+            "feature": "ct_srv_src",
+            "encoded_squared_error": 0.10765901207923889
+          },
+          {
+            "feature": "dtcpb",
+            "encoded_squared_error": 0.0750342532992363
+          },
+          {
+            "feature": "proto",
+            "encoded_squared_error": 0.0618885513534666
+          },
+          {
+            "feature": "ct_flw_http_mthd",
+            "encoded_squared_error": 0.06075627729296684
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion.",
+          "Reconstruction error exceeds anomaly threshold."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 35.532264002540614
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Fuzzers"
+    },
+    {
+      "prediction": "Generic",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Generic",
+        "binary_attack_score": 0.9999938011169434,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 8.294682629639283e-07,
+          "Backdoor": 3.3188428005814785e-07,
+          "DoS": 1.626904918339278e-06,
+          "Exploits": 2.148196472262498e-06,
+          "Fuzzers": 1.1716624612745363e-06,
+          "Generic": 0.999992847442627,
+          "Reconnaissance": 9.821832236411865e-07,
+          "Shellcode": 1.1010188671889409e-07,
+          "Worms": 9.459995453653391e-09
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 11.996843338012695,
+          "additivity_error": 7.62939453125e-06,
+          "features": [
+            {
+              "feature": "ct_dst_sport_ltm",
+              "observed_value": 24.0,
+              "contribution": 3.0069077014923096,
+              "direction": "supports"
+            },
+            {
+              "feature": "service",
+              "observed_value": "dns",
+              "contribution": 2.6174460910442576,
+              "direction": "supports"
+            },
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 1.7736073732376099,
+              "direction": "supports"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 114.0,
+              "contribution": 1.0548487901687622,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_src_ltm",
+              "observed_value": 36.0,
+              "contribution": 0.9732055068016052,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 38.0,
+              "contribution": -0.7039148807525635,
+              "direction": "opposes"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 57.0,
+              "contribution": 0.4982492923736572,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_state_ttl",
+              "observed_value": 2.0,
+              "contribution": 0.41076043248176575,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_src_dport_ltm",
+              "observed_value": 36.0,
+              "contribution": 0.32549697160720825,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_ltm",
+              "observed_value": 36.0,
+              "contribution": 0.26640239357948303,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "Generic",
+          "output_space": "raw class margin",
+          "base_value": -0.2221282720565796,
+          "raw_margin": 9.177567481994629,
+          "additivity_error": 5.7220458984375e-06,
+          "features": [
+            {
+              "feature": "service",
+              "observed_value": "dns",
+              "contribution": 5.279555841345541,
+              "direction": "supports"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 114.0,
+              "contribution": 1.2357840538024902,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 38.0,
+              "contribution": 1.12624192237854,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 38.0,
+              "contribution": 0.5340513586997986,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_ltm",
+              "observed_value": 36.0,
+              "contribution": 0.463582307100296,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 57.0,
+              "contribution": 0.4265373647212982,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_src_ltm",
+              "observed_value": 36.0,
+              "contribution": -0.3737303614616394,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sload",
+              "observed_value": 45600000.0,
+              "contribution": 0.2711664140224457,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_sport_ltm",
+              "observed_value": 24.0,
+              "contribution": 0.23384110629558563,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 38.0,
+              "contribution": 0.11044052243232727,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Generic",
+        "model_score": 0.9999953508377075,
+        "class_scores": {
+          "Analysis": 2.5310434637049184e-08,
+          "Backdoor": 2.771305140925051e-08,
+          "DoS": 7.251744449376929e-08,
+          "Exploits": 1.2141276783950161e-06,
+          "Fuzzers": 2.3673044324823422e-07,
+          "Generic": 0.9999953508377075,
+          "Normal": 2.9333136808418203e-06,
+          "Reconnaissance": 1.712427319944254e-07,
+          "Shellcode": 9.557306335228333e-12,
+          "Worms": 1.555138906539355e-09
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.22841885685920715,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 41.19885479077624,
+        "flagged": true,
+        "top_reconstruction_errors": [
+          {
+            "feature": "service",
+            "encoded_squared_error": 13.683175078826025
+          },
+          {
+            "feature": "ct_dst_ltm",
+            "encoded_squared_error": 5.896781921386719
+          },
+          {
+            "feature": "sttl",
+            "encoded_squared_error": 4.728424072265625
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "encoded_squared_error": 2.731163263320923
+          },
+          {
+            "feature": "ct_state_ttl",
+            "encoded_squared_error": 2.69110369682312
+          },
+          {
+            "feature": "smean",
+            "encoded_squared_error": 2.644685983657837
+          },
+          {
+            "feature": "ct_srv_dst",
+            "encoded_squared_error": 2.0124964714050293
+          },
+          {
+            "feature": "ct_srv_src",
+            "encoded_squared_error": 1.9527544975280762
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion.",
+          "Reconstruction error exceeds anomaly threshold."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 34.532648998720106
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Generic"
+    },
+    {
+      "prediction": "Normal",
+      "review_priority": "Low",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Normal",
+        "binary_attack_score": 1.5050087313284166e-05,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 0.0003250010486226529,
+          "Backdoor": 0.0011299846228212118,
+          "DoS": 0.16803154349327087,
+          "Exploits": 0.8270871043205261,
+          "Fuzzers": 0.0007564338156953454,
+          "Generic": 0.0009782761335372925,
+          "Reconnaissance": 0.0016659003449603915,
+          "Shellcode": 1.9599827282945625e-05,
+          "Worms": 6.096111974329688e-06
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": -11.104111671447754,
+          "additivity_error": 2.86102294921875e-06,
+          "features": [
+            {
+              "feature": "sttl",
+              "observed_value": 31.0,
+              "contribution": -9.344172477722168,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_state_ttl",
+              "observed_value": 0.0,
+              "contribution": -2.27000093460083,
+              "direction": "opposes"
+            },
+            {
+              "feature": "service",
+              "observed_value": "dns",
+              "contribution": 1.0009184433679366,
+              "direction": "supports"
+            },
+            {
+              "feature": "dload",
+              "observed_value": 629531.375,
+              "contribution": -0.4733431339263916,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dmean",
+              "observed_value": 89.0,
+              "contribution": 0.2134167104959488,
+              "direction": "supports"
+            },
+            {
+              "feature": "dur",
+              "observed_value": 0.001131,
+              "contribution": -0.20239809155464172,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dttl",
+              "observed_value": 29.0,
+              "contribution": -0.1929667741060257,
+              "direction": "opposes"
+            },
+            {
+              "feature": "rate",
+              "observed_value": 2652.5199,
+              "contribution": -0.13609318435192108,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sinpkt",
+              "observed_value": 0.002,
+              "contribution": -0.12575289607048035,
+              "direction": "opposes"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 2.0,
+              "contribution": 0.12240739166736603,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": null,
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Normal",
+        "model_score": 0.9999860525131226,
+        "class_scores": {
+          "Analysis": 1.775813274207394e-07,
+          "Backdoor": 2.4232715833960583e-10,
+          "DoS": 9.120504955717479e-07,
+          "Exploits": 4.575399543682579e-06,
+          "Fuzzers": 4.8586894081381615e-06,
+          "Generic": 9.996491598940338e-07,
+          "Normal": 0.9999860525131226,
+          "Reconnaissance": 2.358229949095403e-06,
+          "Shellcode": 3.1809483935774097e-09,
+          "Worms": 7.218150521737243e-10
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.0001071437873179093,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 0.01932503032429229,
+        "flagged": false,
+        "top_reconstruction_errors": [
+          {
+            "feature": "proto",
+            "encoded_squared_error": 0.004479239381485867
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 0.0037098900491230324
+          },
+          {
+            "feature": "state",
+            "encoded_squared_error": 0.0025206480131600983
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "encoded_squared_error": 0.0013759336434304714
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "encoded_squared_error": 0.0012434619711712003
+          },
+          {
+            "feature": "stcpb",
+            "encoded_squared_error": 0.0006299138767644763
+          },
+          {
+            "feature": "sload",
+            "encoded_squared_error": 0.0006205624667927623
+          },
+          {
+            "feature": "dtcpb",
+            "encoded_squared_error": 0.0006170787964947522
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "No configured model or anomaly flag was triggered."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 16.858136004884727
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Normal"
+    },
+    {
+      "prediction": "Reconnaissance",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Reconnaissance",
+        "binary_attack_score": 0.9983488321304321,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 6.521133400383405e-06,
+          "Backdoor": 6.570058030774817e-05,
+          "DoS": 0.0002839633380062878,
+          "Exploits": 0.0002628968213684857,
+          "Fuzzers": 6.96023489581421e-05,
+          "Generic": 3.3762720704544336e-05,
+          "Reconnaissance": 0.9991846680641174,
+          "Shellcode": 9.283221152145416e-05,
+          "Worms": 9.700996628225766e-08
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 6.404593467712402,
+          "additivity_error": 1.9073486328125e-06,
+          "features": [
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 1.6907602548599243,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 1.0,
+              "contribution": 0.8701481819152832,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 1.0,
+              "contribution": 0.6184038519859314,
+              "direction": "supports"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 564.0,
+              "contribution": 0.6075409054756165,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 56.0,
+              "contribution": 0.436016321182251,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.006426,
+              "contribution": 0.3769279420375824,
+              "direction": "supports"
+            },
+            {
+              "feature": "tcprtt",
+              "observed_value": 0.052478,
+              "contribution": 0.34908613562583923,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 1.0,
+              "contribution": 0.330867201089859,
+              "direction": "supports"
+            },
+            {
+              "feature": "djit",
+              "observed_value": 142.540141,
+              "contribution": 0.11237148195505142,
+              "direction": "supports"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "tcp",
+              "contribution": 0.10863255666754412,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "Reconnaissance",
+          "output_space": "raw class margin",
+          "base_value": 0.32512715458869934,
+          "raw_margin": 6.757349014282227,
+          "additivity_error": 5.7220458984375e-06,
+          "features": [
+            {
+              "feature": "sbytes",
+              "observed_value": 564.0,
+              "contribution": 2.1184587478637695,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 56.0,
+              "contribution": 1.7367913722991943,
+              "direction": "supports"
+            },
+            {
+              "feature": "sjit",
+              "observed_value": 5445.204051,
+              "contribution": 0.8834459781646729,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 1.0,
+              "contribution": 0.6249854564666748,
+              "direction": "supports"
+            },
+            {
+              "feature": "service",
+              "observed_value": "-",
+              "contribution": -0.2763928849306012,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 354.0,
+              "contribution": 0.26005199551582336,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.006426,
+              "contribution": 0.1817774921655655,
+              "direction": "supports"
+            },
+            {
+              "feature": "dmean",
+              "observed_value": 44.0,
+              "contribution": 0.1555526852607727,
+              "direction": "supports"
+            },
+            {
+              "feature": "djit",
+              "observed_value": 142.540141,
+              "contribution": 0.1501084417104721,
+              "direction": "supports"
+            },
+            {
+              "feature": "dpkts",
+              "observed_value": 8.0,
+              "contribution": 0.11700654774904251,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Reconnaissance",
+        "model_score": 0.9991063475608826,
+        "class_scores": {
+          "Analysis": 3.353124355953696e-08,
+          "Backdoor": 7.877652933530044e-06,
+          "DoS": 0.00036755643668584526,
+          "Exploits": 0.00030628155218437314,
+          "Fuzzers": 3.864779864670709e-05,
+          "Generic": 0.00011135997920064256,
+          "Normal": 5.6778582802508026e-05,
+          "Reconnaissance": 0.9991063475608826,
+          "Shellcode": 4.989908120478503e-06,
+          "Worms": 1.0999442423553774e-07
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.001926326542161405,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 0.34744262615342336,
+        "flagged": false,
+        "top_reconstruction_errors": [
+          {
+            "feature": "synack",
+            "encoded_squared_error": 0.053846731781959534
+          },
+          {
+            "feature": "dttl",
+            "encoded_squared_error": 0.04924383759498596
+          },
+          {
+            "feature": "ct_srv_dst",
+            "encoded_squared_error": 0.04425308108329773
+          },
+          {
+            "feature": "sttl",
+            "encoded_squared_error": 0.03602377697825432
+          },
+          {
+            "feature": "ct_dst_ltm",
+            "encoded_squared_error": 0.03335365280508995
+          },
+          {
+            "feature": "sloss",
+            "encoded_squared_error": 0.024962009862065315
+          },
+          {
+            "feature": "stcpb",
+            "encoded_squared_error": 0.01583840884268284
+          },
+          {
+            "feature": "dload",
+            "encoded_squared_error": 0.01490936242043972
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 34.90870200039353
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Reconnaissance"
+    },
+    {
+      "prediction": "Shellcode",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Shellcode",
+        "binary_attack_score": 0.995639443397522,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 0.0004979434888809919,
+          "Backdoor": 0.001847395789809525,
+          "DoS": 0.03122437745332718,
+          "Exploits": 0.3265136778354645,
+          "Fuzzers": 0.001237525255419314,
+          "Generic": 0.0011859922669827938,
+          "Reconnaissance": 0.0036374139599502087,
+          "Shellcode": 0.6338199377059937,
+          "Worms": 3.57585413439665e-05
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 5.430778503417969,
+          "additivity_error": 2.86102294921875e-06,
+          "features": [
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 1.6543697118759155,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 1.0,
+              "contribution": 0.8047376275062561,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 1.0,
+              "contribution": 0.4303024709224701,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 113.0,
+              "contribution": 0.39756178855895996,
+              "direction": "supports"
+            },
+            {
+              "feature": "tcprtt",
+              "observed_value": 0.056937,
+              "contribution": 0.26521027088165283,
+              "direction": "supports"
+            },
+            {
+              "feature": "dload",
+              "observed_value": 9878.449219,
+              "contribution": 0.22986184060573578,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.011034,
+              "contribution": 0.22549420595169067,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 2.0,
+              "contribution": 0.2171679586172104,
+              "direction": "supports"
+            },
+            {
+              "feature": "dinpkt",
+              "observed_value": 34.072398,
+              "contribution": 0.11490241438150406,
+              "direction": "supports"
+            },
+            {
+              "feature": "dur",
+              "observed_value": 0.181405,
+              "contribution": 0.11004259437322617,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "Shellcode",
+          "output_space": "raw class margin",
+          "base_value": -0.9418448209762573,
+          "raw_margin": 2.7277016639709473,
+          "additivity_error": 9.5367431640625e-07,
+          "features": [
+            {
+              "feature": "smean",
+              "observed_value": 113.0,
+              "contribution": 1.0816996097564697,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 1.0,
+              "contribution": 1.0191057920455933,
+              "direction": "supports"
+            },
+            {
+              "feature": "service",
+              "observed_value": "-",
+              "contribution": 0.6505117139458889,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_src_dport_ltm",
+              "observed_value": 1.0,
+              "contribution": 0.49768051505088806,
+              "direction": "supports"
+            },
+            {
+              "feature": "spkts",
+              "observed_value": 10.0,
+              "contribution": 0.2687867283821106,
+              "direction": "supports"
+            },
+            {
+              "feature": "sinpkt",
+              "observed_value": 18.336444,
+              "contribution": 0.21568910777568817,
+              "direction": "supports"
+            },
+            {
+              "feature": "ackdat",
+              "observed_value": 0.045903,
+              "contribution": -0.19621868431568146,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dload",
+              "observed_value": 9878.449219,
+              "contribution": 0.1890837550163269,
+              "direction": "supports"
+            },
+            {
+              "feature": "proto",
+              "observed_value": "tcp",
+              "contribution": -0.17303493473445997,
+              "direction": "opposes"
+            },
+            {
+              "feature": "sload",
+              "observed_value": 44938.125,
+              "contribution": 0.162284255027771,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Shellcode",
+        "model_score": 0.7146970629692078,
+        "class_scores": {
+          "Analysis": 1.5146930820719717e-07,
+          "Backdoor": 0.008079293183982372,
+          "DoS": 0.04767188802361488,
+          "Exploits": 0.21870820224285126,
+          "Fuzzers": 0.0019943220540881157,
+          "Generic": 0.008426961489021778,
+          "Normal": 0.0003926843055523932,
+          "Reconnaissance": 1.1127800462418236e-05,
+          "Shellcode": 0.7146970629692078,
+          "Worms": 1.8261593140778132e-05
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.0013814884005114436,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 0.24917268561104142,
+        "flagged": false,
+        "top_reconstruction_errors": [
+          {
+            "feature": "synack",
+            "encoded_squared_error": 0.05198501795530319
+          },
+          {
+            "feature": "ct_srv_dst",
+            "encoded_squared_error": 0.030540844425559044
+          },
+          {
+            "feature": "sloss",
+            "encoded_squared_error": 0.029763350263237953
+          },
+          {
+            "feature": "ct_dst_src_ltm",
+            "encoded_squared_error": 0.0159431342035532
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 0.01587224744000082
+          },
+          {
+            "feature": "dttl",
+            "encoded_squared_error": 0.015607600100338459
+          },
+          {
+            "feature": "stcpb",
+            "encoded_squared_error": 0.01303812675178051
+          },
+          {
+            "feature": "tcprtt",
+            "encoded_squared_error": 0.00947868824005127
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 34.32399399753194
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Shellcode"
+    },
+    {
+      "prediction": "Worms",
+      "review_priority": "High",
+      "primary": {
+        "model": "xgboost_hierarchical",
+        "prediction": "Worms",
+        "binary_attack_score": 0.9973358511924744,
+        "decision_threshold": 0.5,
+        "conditional_attack_scores": {
+          "Analysis": 1.9217864974052645e-05,
+          "Backdoor": 0.0004227634344715625,
+          "DoS": 0.0007023726357147098,
+          "Exploits": 0.005819992627948523,
+          "Fuzzers": 0.00018547670333646238,
+          "Generic": 6.280536763370037e-05,
+          "Reconnaissance": 0.0001909388811327517,
+          "Shellcode": 3.3425721994717605e-06,
+          "Worms": 0.9925931096076965
+        },
+        "binary_explanation": {
+          "output_space": "raw attack log-odds",
+          "base_value": 0.7799568772315979,
+          "raw_margin": 5.925200462341309,
+          "additivity_error": 1.430511474609375e-06,
+          "features": [
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 1.6496329307556152,
+              "direction": "supports"
+            },
+            {
+              "feature": "service",
+              "observed_value": "http",
+              "contribution": 0.9610178553309652,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_dst",
+              "observed_value": 1.0,
+              "contribution": 0.7064676284790039,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 130.0,
+              "contribution": 0.39546865224838257,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_srv_src",
+              "observed_value": 1.0,
+              "contribution": 0.3935645520687103,
+              "direction": "supports"
+            },
+            {
+              "feature": "trans_depth",
+              "observed_value": 1.0,
+              "contribution": 0.30423229932785034,
+              "direction": "supports"
+            },
+            {
+              "feature": "ct_dst_src_ltm",
+              "observed_value": 1.0,
+              "contribution": 0.2681187391281128,
+              "direction": "supports"
+            },
+            {
+              "feature": "dtcpb",
+              "observed_value": 854448978.0,
+              "contribution": 0.1784580498933792,
+              "direction": "supports"
+            },
+            {
+              "feature": "stcpb",
+              "observed_value": 4039653977.0,
+              "contribution": -0.1613864004611969,
+              "direction": "opposes"
+            },
+            {
+              "feature": "dbytes",
+              "observed_value": 268.0,
+              "contribution": 0.1347903311252594,
+              "direction": "supports"
+            }
+          ]
+        },
+        "category_explanation": {
+          "category": "Worms",
+          "output_space": "raw class margin",
+          "base_value": -1.5210026502609253,
+          "raw_margin": 6.090091705322266,
+          "additivity_error": 9.5367431640625e-07,
+          "features": [
+            {
+              "feature": "service",
+              "observed_value": "http",
+              "contribution": 3.2147591821849346,
+              "direction": "supports"
+            },
+            {
+              "feature": "sbytes",
+              "observed_value": 1302.0,
+              "contribution": 2.7390692234039307,
+              "direction": "supports"
+            },
+            {
+              "feature": "smean",
+              "observed_value": 130.0,
+              "contribution": 0.9481196999549866,
+              "direction": "supports"
+            },
+            {
+              "feature": "stcpb",
+              "observed_value": 4039653977.0,
+              "contribution": 0.5400645136833191,
+              "direction": "supports"
+            },
+            {
+              "feature": "synack",
+              "observed_value": 0.061931,
+              "contribution": 0.32018226385116577,
+              "direction": "supports"
+            },
+            {
+              "feature": "dload",
+              "observed_value": 1854.475464,
+              "contribution": 0.2775062620639801,
+              "direction": "supports"
+            },
+            {
+              "feature": "ackdat",
+              "observed_value": 0.120949,
+              "contribution": -0.26475149393081665,
+              "direction": "opposes"
+            },
+            {
+              "feature": "tcprtt",
+              "observed_value": 0.18288,
+              "contribution": 0.22728820145130157,
+              "direction": "supports"
+            },
+            {
+              "feature": "sttl",
+              "observed_value": 254.0,
+              "contribution": 0.17832016944885254,
+              "direction": "supports"
+            },
+            {
+              "feature": "dinpkt",
+              "observed_value": 180.875,
+              "contribution": 0.16415506601333618,
+              "direction": "supports"
+            }
+          ]
+        },
+        "limitations": [
+          "Feature contributions explain model behavior.",
+          "They do not establish attack causation.",
+          "Model scores are not calibrated probabilities.",
+          "Predictions require human review."
+        ]
+      },
+      "neural": {
+        "prediction": "Worms",
+        "model_score": 0.9638957977294922,
+        "class_scores": {
+          "Analysis": 2.9060422548354836e-06,
+          "Backdoor": 0.0039606839418411255,
+          "DoS": 0.0006962990155443549,
+          "Exploits": 0.0298197902739048,
+          "Fuzzers": 0.00020071424660272896,
+          "Generic": 0.0003507464425638318,
+          "Normal": 0.0003108625242020935,
+          "Reconnaissance": 0.0007248742040246725,
+          "Shellcode": 3.7297755625331774e-05,
+          "Worms": 0.9638957977294922
+        }
+      },
+      "anomaly": {
+        "reconstruction_error": 0.01357230544090271,
+        "threshold": 0.005544301122426987,
+        "threshold_ratio": 2.4479740802681205,
+        "flagged": true,
+        "top_reconstruction_errors": [
+          {
+            "feature": "sttl",
+            "encoded_squared_error": 0.7670338153839111
+          },
+          {
+            "feature": "service",
+            "encoded_squared_error": 0.40803688640124847
+          },
+          {
+            "feature": "trans_depth",
+            "encoded_squared_error": 0.21044960618019104
+          },
+          {
+            "feature": "ct_flw_http_mthd",
+            "encoded_squared_error": 0.19466419517993927
+          },
+          {
+            "feature": "synack",
+            "encoded_squared_error": 0.1465480625629425
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "encoded_squared_error": 0.14085029065608978
+          },
+          {
+            "feature": "ackdat",
+            "encoded_squared_error": 0.1343403458595276
+          },
+          {
+            "feature": "dtcpb",
+            "encoded_squared_error": 0.09893805533647537
+          }
+        ]
+      },
+      "correlation": {
+        "category_agreement": true,
+        "binary_agreement": true,
+        "near_decision_boundary": false,
+        "unknown_categories": [],
+        "reasons": [
+          "Primary classifier indicates suspected intrusion.",
+          "Reconstruction error exceeds anomaly threshold."
+        ]
+      },
+      "runtime": {
+        "neural_device": "cuda",
+        "analysis_ms": 33.81893599726027
+      },
+      "limitations": [
+        "Priority is a triage rule, not calibrated risk.",
+        "The primary classifier determines the prediction.",
+        "Model agreement is not independent confirmation.",
+        "Model scores are not calibrated probabilities.",
+        "Low priority does not establish safe traffic.",
+        "No automatic blocking or remediation is performed."
+      ],
+      "actual_class": "Worms"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Python
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Local runtime
+.local/
+*.sqlite*
+*.db
+*.log
+
+# Datasets and model artifacts
+data/
+models/
+reports/live/
+
+# Private network captures
+*.pcap
+*.pcapng
+*.etl
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Operating systems
+.DS_Store
+Thumbs.db

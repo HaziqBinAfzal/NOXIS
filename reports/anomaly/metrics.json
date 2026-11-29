@@ -1,0 +1,94 @@
+{
+  "model": "NOXIS Normal Traffic Autoencoder",
+  "training_method": "normal-only reconstruction",
+  "training_records": 44800,
+  "attack_records_used_for_training": 0,
+  "validation_records": 35068,
+  "parameters": 68690,
+  "encoded_features": 194,
+  "latent_dimensions": 16,
+  "epochs": 30,
+  "threshold": 0.005544301122426987,
+  "threshold_method": "normal validation 95th percentile",
+  "validation_false_positive_rate": 0.05,
+  "validation_attack_flag_rate": 0.7792022792022792,
+  "validation_roc_auc": 0.9078226899734253,
+  "validation_average_precision": 0.9610091415031005,
+  "training_seconds": 16.292454603004444,
+  "peak_gpu_memory_gib": 0.020962238311767578,
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "per_class": {
+    "Analysis": {
+      "samples": 400,
+      "flagged": 332,
+      "flagged_rate": 0.83,
+      "mean_reconstruction_error": 0.06433518975973129
+    },
+    "Backdoor": {
+      "samples": 349,
+      "flagged": 321,
+      "flagged_rate": 0.9197707736389685,
+      "mean_reconstruction_error": 0.08596950769424438
+    },
+    "DoS": {
+      "samples": 2453,
+      "flagged": 2258,
+      "flagged_rate": 0.9205055034651447,
+      "mean_reconstruction_error": 0.08829879015684128
+    },
+    "Exploits": {
+      "samples": 6678,
+      "flagged": 5877,
+      "flagged_rate": 0.8800539083557951,
+      "mean_reconstruction_error": 0.07327286154031754
+    },
+    "Fuzzers": {
+      "samples": 3637,
+      "flagged": 1005,
+      "flagged_rate": 0.2763266428375034,
+      "mean_reconstruction_error": 0.02306356094777584
+    },
+    "Generic": {
+      "samples": 8000,
+      "flagged": 7950,
+      "flagged_rate": 0.99375,
+      "mean_reconstruction_error": 0.19101989269256592
+    },
+    "Normal": {
+      "samples": 11200,
+      "flagged": 560,
+      "flagged_rate": 0.05,
+      "mean_reconstruction_error": 0.0021866653114557266
+    },
+    "Reconnaissance": {
+      "samples": 2098,
+      "flagged": 814,
+      "flagged_rate": 0.38798856053384173,
+      "mean_reconstruction_error": 0.033588558435440063
+    },
+    "Shellcode": {
+      "samples": 227,
+      "flagged": 17,
+      "flagged_rate": 0.07488986784140969,
+      "mean_reconstruction_error": 0.007289233151823282
+    },
+    "Worms": {
+      "samples": 26,
+      "flagged": 24,
+      "flagged_rate": 0.9230769230769231,
+      "mean_reconstruction_error": 0.07254137098789215
+    }
+  },
+  "artifacts": {
+    "models/anomaly/autoencoder.pt": "7ff75849ccc151065efe9a468e7b1b79c147567ef396d65e395d6dff18407fbb",
+    "models/anomaly/scaler.joblib": "690af3256a0c8835a3bbfb4db516f6b7393867e4eb7d1571913c8774da3d1c27",
+    "models/v2/preprocessor.joblib": "197f0d193bc6e576c5b8c8cb07baa55fa05f1f2df6a7a07ffe0ca360737bb35f"
+  },
+  "limitations": [
+    "Anomaly score is reconstruction error, not attack probability.",
+    "Validation normal records were used for threshold estimation.",
+    "Anomaly detection does not establish zero-day detection.",
+    "Normal-only autoencoder training uses an existing feature encoder.",
+    "Live network performance is unverified."
+  ]
+}

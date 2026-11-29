@@ -1,0 +1,34 @@
+{
+  "test_benchmark": {
+    "v1_model": "xgboost",
+    "v2_model": "xgboost_hierarchical",
+    "v1_accuracy": 0.6873755040567459,
+    "v2_accuracy": 0.7482024000388671,
+    "v1_macro_f1": 0.5159020014991044,
+    "v2_macro_f1": 0.5413083861430338,
+    "v1_false_positive_rate": 0.3860810810810811,
+    "v2_false_positive_rate": 0.2691081081081081,
+    "v1_attack_detection_rate": 0.992676255183976,
+    "v2_attack_detection_rate": 0.9825288979087621,
+    "v1_false_positives": 14285,
+    "v2_false_positives": 9957,
+    "v1_false_negatives": 332,
+    "v2_false_negatives": 792
+  },
+  "test_strict": {
+    "v1_model": "xgboost",
+    "v2_model": "xgboost_hierarchical",
+    "v1_accuracy": 0.6953120517185318,
+    "v2_accuracy": 0.7692749077137884,
+    "v1_macro_f1": 0.5932665203783737,
+    "v2_macro_f1": 0.6160463698959637,
+    "v1_false_positive_rate": 0.3750222803160834,
+    "v2_false_positive_rate": 0.25530271522785336,
+    "v1_attack_detection_rate": 0.9907631169110145,
+    "v2_attack_detection_rate": 0.9631061704527146,
+    "v1_false_positives": 12624,
+    "v2_false_positives": 8594,
+    "v1_false_negatives": 172,
+    "v2_false_negatives": 687
+  }
+}
