@@ -1,410 +1,430 @@
- <div align="center">
+<div align="center">
 
-# N O X I S
+<br>
 
-### PRECISION THREAT ANALYSIS
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:202020,100:080808&height=220&section=header&text=N%20O%20X%20I%20S&fontSize=85&fontColor=FFFFFF&animation=fadeIn&fontAlignY=43&desc=PRECISION%20THREAT%20ANALYSIS&descSize=15&descAlignY=72" width="100%" alt="NOXIS — Precision Threat Analysis"/>
 
-**AI-Powered Network Intelligence & Behavioral Analysis**
+<br>
 
-*Observe. Classify. Understand.*
+**NETWORK INTELLIGENCE / MACHINE LEARNING / EXPLAINABLE AI**
 
-![Python](https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-151515?style=for-the-badge&logo=pytorch&logoColor=white)
-![NVIDIA](https://img.shields.io/badge/CUDA-151515?style=for-the-badge&logo=nvidia&logoColor=white)
-![React](https://img.shields.io/badge/React-151515?style=for-the-badge&logo=react&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-151515?style=for-the-badge&logo=fastapi&logoColor=white)
+An experimental intelligence platform engineered to classify, observe and interpret network behavior.
 
-![Status](https://img.shields.io/badge/Status-Research_Prototype-black?style=flat-square)
-![Tests](https://img.shields.io/badge/Tests-15_Passed-success?style=flat-square)
-![AI](https://img.shields.io/badge/Intelligence-Multi_Model-black?style=flat-square)
+<br>
 
-**Haziq Shahzad**
+![Python](https://img.shields.io/badge/PYTHON-151515?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PYTORCH-151515?style=for-the-badge&logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-151515?style=for-the-badge&logo=nvidia&logoColor=white)
+![React](https://img.shields.io/badge/REACT-151515?style=for-the-badge&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FASTAPI-151515?style=for-the-badge&logo=fastapi&logoColor=white)
 
-DecodeLabs · Artificial Intelligence Internship
+<br>
 
-Week 02 — Data Classification Using AI
+[Overview](#01--the-intelligence) · [Architecture](#02--architecture) · [Research](#04--research-and-evaluation) · [Live Intelligence](#05--live-network-intelligence) · [Interface](#06--velocity) · [Execution](#08--execution)
+
+<br>
+
+**DECODELABS — AI INTERNSHIP**
+
+WEEK 02 / DATA CLASSIFICATION USING AI
+
+<sub>Developed by Haziq Shahzad · 2026</sub>
+
+<br>
 
 </div>
 
 ---
 
-## 01 / Introduction
+## 01 / THE INTELLIGENCE
 
-NOXIS is an experimental AI-powered network intelligence platform designed to explore the intersection of machine learning, cybersecurity, behavioral analytics and explainable artificial intelligence.
+> Beyond classification. Towards understanding.
 
-Built as part of my DecodeLabs AI internship, NOXIS extends traditional data classification beyond a conventional machine learning notebook into an interactive research environment.
+NOXIS is an AI-powered network intelligence research platform that brings together supervised machine learning, deep neural networks, behavioral anomaly detection and explainable artificial intelligence.
 
-The platform combines supervised classification, neural intelligence, anomaly detection, live network instrumentation and explainable decision-making within a unified interface.
+Originally developed for the DecodeLabs AI internship, NOXIS transforms a conventional data classification assignment into an interactive cybersecurity research environment.
 
-The objective is not simply to classify network activity, but to understand the evidence behind each prediction.
+The platform operates through two distinct intelligence systems:
 
-> Intelligence without explainability is incomplete.
+- **Supervised Intelligence** — classifies historical network records across ten categories using trained machine learning and neural models.
+- **Behavioral Intelligence** — observes actual local network traffic and identifies deviations from an experimentally trained behavioral baseline.
 
----
-
-## 02 / Research at a Glance
+Both systems are presented through VELOCITY, a custom interactive intelligence interface.
 
 <div align="center">
 
-| 257,673 | 10 | 42 |
-|:---:|:---:|:---:|
-| Dataset Records | Classification Categories | Predictive Features |
+<br>
 
-| 345,418 | 23 | 15/15 |
+| **257,673** | **345,418** | **10** |
 |:---:|:---:|:---:|
-| Neural Parameters | Live Behavioral Features | Backend Tests Passed |
+| Original Dataset Records | Neural Parameters | Classification Categories |
 
-| 76.93% | 96.31% | 61.60% |
+| **42** | **23** | **15/15** |
 |:---:|:---:|:---:|
-| Strict Benchmark Accuracy | Attack Detection Rate | Macro F1 Score |
+| Supervised Features | Live Behavioral Features | Backend Tests Passed |
+
+<br>
 
 </div>
 
-The historical attack detection rate is accompanied by a 25.53% false positive rate. These figures are research benchmark results, not validated live detection performance.
-
 ---
 
-## 03 / Intelligence Architecture
+## 02 / ARCHITECTURE
 
-NOXIS operates through two distinct intelligence pipelines:
-
-**Supervised Network Classification**
-
-Historical network records are processed through trained machine learning and neural models to classify network behavior and generate explainable findings.
-
-**Live Behavioral Intelligence**
-
-Actual local network observations are converted into behavioral features and analyzed using a separately trained anomaly detection model.
-
-### Architectural Overview
+NOXIS separates historical classification from live behavioral inference, ensuring that independently trained models operate with their appropriate feature schemas.
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#171717','primaryTextColor':'#FFFFFF','primaryBorderColor':'#555555','lineColor':'#888888','secondaryColor':'#222222','tertiaryColor':'#303030','clusterBkg':'#191919','clusterBorder':'#555555','titleColor':'#999999'}}}%%
 flowchart TD
-    A[Network Intelligence] --> B[Historical Dataset]
-    A --> C[Live Network Traffic]
 
-    B --> D[Data Preprocessing]
-    D --> E[Hierarchical XGBoost]
-    D --> F[Neural Classifier]
-    D --> G[Autoencoder]
+    subgraph DATA["01 — DATA ACQUISITION"]
+        A["UNSW-NB15 Dataset"]
+        B["Authorized Local Network"]
+    end
 
-    E --> H[SHAP Explainability]
-    F --> I[Intelligence Correlation]
-    G --> I
-    H --> I
+    subgraph PROCESS["02 — FEATURE ENGINEERING"]
+        C["42 Supervised Features"]
+        D["23 Behavioral Features"]
+    end
 
-    C --> J[Packet Acquisition]
-    J --> K[Flow Feature Extraction]
-    K --> L[Isolation Forest]
+    subgraph CORE["03 — INTELLIGENCE ENGINES"]
+        E["Hierarchical XGBoost"]
+        F["Residual Neural Network"]
+        G["Neural Autoencoder"]
+        H["Isolation Forest"]
+    end
 
-    I --> M[FastAPI Intelligence Layer]
-    L --> M
+    subgraph EVIDENCE["04 — EVIDENCE"]
+        I["SHAP Attribution"]
+        J["Intelligence Correlation"]
+        K["Behavioral Anomaly Findings"]
+    end
 
-    M --> N[VELOCITY Interface]
-    M --> O[Investigation Archive]
+    subgraph SERVICE["05 — APPLICATION SERVICES"]
+        L["FastAPI"]
+        M["SQLite Investigation Archive"]
+    end
+
+    N["VELOCITY — Intelligence Interface"]
+
+    A --> C
+    B --> D
+    C --> E
+    C --> F
+    C --> G
+    D --> H
+    E --> I
+    I --> J
+    F --> J
+    G --> J
+    H --> K
+    J --> L
+    K --> L
+    J -->|"Selected investigations"| M
+    M --> L
+    L --> N
 ```
 
+### Design principles
+
+| Principle | Implementation |
+|---|---|
+| Modular intelligence | Separate classification, reconstruction and behavioral engines |
+| Explainability | Signed SHAP feature contributions |
+| Evidence integrity | Model artifact checksum verification |
+| Human oversight | Review priorities rather than automated enforcement |
+| Local execution | Local inference, storage and network instrumentation |
+| Scientific transparency | Explicit evaluation metrics and research limitations |
+
 ---
 
-## 04 / Artificial Intelligence Engines
+## 03 / THE AI ENGINES
 
-| Intelligence Engine | Technology | Function |
+NOXIS incorporates multiple machine learning approaches to investigate the strengths and limitations of different classification strategies.
+
+| Engine | Architecture / Technology | Responsibility |
 |---|---|---|
-| Statistical Classification | Logistic Regression | Baseline classification |
-| Ensemble Learning | Random Forest | Nonlinear pattern recognition |
-| Gradient Boosting | XGBoost | Network classification |
-| Gradient Boosting | LightGBM | Comparative model evaluation |
-| Hierarchical Intelligence | XGBoost | Binary and attack-category classification |
-| Deep Learning | PyTorch Residual MLP | Neural multiclass predictions |
-| Reconstruction Intelligence | Autoencoder | Behavioral deviation analysis |
-| Explainable AI | SHAP | Feature contribution analysis |
-| Behavioral Intelligence | Isolation Forest | Live anomaly detection |
+| CLASSICAL | Logistic Regression · Random Forest | Statistical and ensemble baselines |
+| BOOSTING | XGBoost · LightGBM | Nonlinear traffic classification |
+| PRIMARY | Hierarchical XGBoost | Binary detection and attack categorization |
+| NEURAL | PyTorch Residual MLP | Complementary multiclass intelligence |
+| RECONSTRUCTION | Neural Autoencoder | Reconstruction-based anomaly analysis |
+| EXPLAINABILITY | SHAP | Feature-level decision evidence |
+| BEHAVIORAL | Isolation Forest | Experimental live anomaly detection |
 
-Multiple model configurations were evaluated during development to investigate classification performance, detection capability and false-positive trade-offs.
+### Hierarchical Intelligence
+
+The primary model separates network classification into two stages.
+
+```mermaid
+flowchart LR
+    A["Network Record"] --> B["Binary Classifier"]
+    B --> C["Normal"]
+    B --> D["Attack"]
+    D --> E["Attack Category Classifier"]
+    E --> F["Predicted Category"]
+    C --> G["Evidence"]
+    F --> G
+```
+
+This architecture distinguishes normal behavior from predicted attack activity before selecting a more specific attack category.
+
+### Neural Intelligence
+
+The residual neural classifier was trained with GPU acceleration using PyTorch.
+
+```text
+INPUT — 146 ENCODED FEATURES
+              │
+              ▼
+       256-DIM PROJECTION
+              │
+       RESIDUAL BLOCK × 2
+              │
+              ▼
+          128 UNITS
+              │
+           64 UNITS
+              │
+              ▼
+       10-CLASS OUTPUT
+```
+
+| Neural configuration | Specification |
+|---|---|
+| Trainable parameters | 345,418 |
+| Framework | PyTorch |
+| Acceleration | NVIDIA CUDA |
+| Optimization | AdamW |
+| Training objective | Weighted cross-entropy |
+| Training duration | 60 epochs |
+| Selected epoch | 54 |
+
+### Reconstruction Intelligence
+
+The neural autoencoder learns compressed representations of normal-labelled network records.
+
+```text
+194 → 128 → 64 → [16] → 64 → 128 → 194
+                   ↑
+             Latent space
+```
+
+Reconstruction deviation provides a complementary anomaly signal rather than a definitive cybersecurity verdict.
+
+### Explainable Intelligence
+
+SHAP feature attribution exposes the underlying contributions that influence supervised model predictions.
+
+NOXIS combines these explanations with neural predictions, anomaly scores and model disagreement indicators to support human investigation.
+
+Explanations describe model behavior, not proven attack causation.
 
 ---
 
-## 05 / Dataset & Classification
+## 04 / RESEARCH AND EVALUATION
 
-### UNSW-NB15
+### Dataset
 
-The historical classification pipeline uses the UNSW-NB15 cybersecurity research dataset.
+Historical classification uses the UNSW-NB15 cybersecurity research dataset.
 
-| Dataset Property | Value |
+| Property | Value |
 |---|---:|
 | Original records | 257,673 |
+| Original dataset columns | 45 |
 | Predictive features | 42 |
 | Numerical features | 39 |
 | Categorical features | 3 |
 | Classification categories | 10 |
 
-### Classification Categories
+**Classification taxonomy**
 
-| Category | Description |
-|---|---|
-| Normal | Legitimate network behavior |
-| Analysis | Analytical attack activity |
-| Backdoor | Unauthorized access mechanisms |
-| DoS | Denial-of-service activity |
-| Exploits | Exploitation-related behavior |
-| Fuzzers | Unexpected or malformed input activity |
-| Generic | Generic attack activity |
-| Reconnaissance | Network discovery and information gathering |
-| Shellcode | Shellcode-related malicious activity |
-| Worms | Self-propagating malware activity |
+```text
+Normal           Analysis
+Backdoor         DoS
+Exploits         Fuzzers
+Generic          Reconnaissance
+Shellcode        Worms
+```
 
-### Data Engineering Workflow
+Dataset preparation incorporates feature selection, categorical encoding, duplicate analysis, group-aware partitioning and exact-overlap assessment.
 
-- Dataset inspection and validation
-- Feature selection
-- Categorical encoding
-- Duplicate and overlap analysis
-- Group-aware data partitioning
-- Model training and validation
-- Comparative performance evaluation
-- Explainability verification
+[UNSW-NB15 — Official Research Dataset](https://research.unsw.edu.au/projects/unsw-nb15-dataset)
 
-**Dataset source:** [UNSW-NB15 — Official Research Dataset](https://research.unsw.edu.au/projects/unsw-nb15-dataset)
+### Selected Model Performance
 
----
+<div align="center">
 
-## 06 / Scientific Evaluation
+| **76.93%** | **96.31%** | **61.60%** |
+|:---:|:---:|:---:|
+| Accuracy | Attack Detection Rate | Macro F1 |
 
-### Primary Classification Engine
+Strict historical benchmark · 52,283 records
 
-Hierarchical XGBoost was selected as the primary supervised classification engine based on validation performance and detection trade-offs.
-
-| Evaluation Metric | Strict Benchmark |
-|---|---:|
-| Evaluation records | 52,283 |
-| Accuracy | 76.93% |
-| Macro F1 score | 61.60% |
-| Attack detection rate | 96.31% |
-| False positive rate | 25.53% |
+</div>
 
 ### Model Evolution
 
-| Metric | Generation I | Generation II |
+| Evaluation metric | Generation I | Generation II |
 |---|---:|---:|
 | Accuracy | 69.53% | **76.93%** |
 | Macro F1 | 59.33% | **61.60%** |
 | False positive rate | 37.50% | **25.53%** |
 | Attack detection rate | **99.08%** | 96.31% |
 
-Generation II improved overall accuracy and macro F1 while reducing false positives, with a corresponding reduction in attack recall.
+Generation II improved classification accuracy and macro F1 while substantially reducing false positives, with a corresponding reduction in attack recall.
 
-### Binary Confusion Matrix
+### Binary Classification Outcomes
 
 | Actual / Predicted | Normal | Attack |
 |---|---:|---:|
 | Normal | 25,068 | 8,594 |
 | Attack | 687 | 17,934 |
 
-The benchmark was reused during iterative development and should not be interpreted as a completely independent final evaluation.
-
----
-
-## 07 / Neural Intelligence
-
-### Residual Neural Classifier
-
-NOXIS incorporates a PyTorch-based neural network with CUDA acceleration.
+### Performance Visualization
 
 ```text
-Encoded Feature Input
-         │
-         ▼
-   Input Projection
-      256 Units
-         │
-         ▼
-   Residual Blocks
-         │
-         ▼
-      128 Units
-         │
-         ▼
-       64 Units
-         │
-         ▼
-  Classification Output
-       10 Classes
+STRICT BENCHMARK — GENERATION II
+
+Accuracy          ███████████████░░░░░  76.93%
+Attack detection  ███████████████████░  96.31%
+Macro F1          ████████████░░░░░░░░  61.60%
+False positives   █████░░░░░░░░░░░░░░░  25.53%
 ```
 
-**Technical characteristics**
+### Research Interpretation
 
-- 345,418 trainable parameters
-- GPU-accelerated training
-- Residual neural architecture
-- Weighted classification objective
-- Multiclass prediction
-- Model disagreement analysis
+The historical benchmark was reused during iterative development and is therefore not a completely independent final evaluation.
 
-### Reconstruction Intelligence
+The validation false-positive target was not maintained on the test benchmark. Some minority attack categories remain difficult to classify reliably.
 
-A separate neural autoencoder evaluates deviations from normal network behavior.
-
-```text
-194 → 128 → 64 → 16 → 64 → 128 → 194
-```
-
-The model learns compressed representations of normal-labelled training records and measures reconstruction error to identify unusual patterns.
-
-Its anomaly threshold was determined using normal validation records. Independent anomaly test evaluation remains outstanding.
+These results must not be interpreted as validated live cyberattack detection performance.
 
 ---
 
-## 08 / Explainable Artificial Intelligence
+## 05 / LIVE NETWORK INTELLIGENCE
 
-NOXIS integrates SHAP-based feature attribution to provide evidence behind supervised model predictions.
+NOXIS extends historical machine learning classification with actual authorized local network observation.
 
-Instead of displaying only a predicted category, the system exposes feature contributions that influence the classification.
-
-### Explainability capabilities
-
-- Individual feature attribution
-- Signed contribution analysis
-- Original feature grouping
-- Binary classification evidence
-- Attack-category explanations
-- Model agreement and disagreement
-- Interactive evidence inspection
-- Investigation prioritization
-
-The intelligence correlation layer combines findings from classical machine learning, neural classification and reconstruction-based anomaly detection.
-
-Model explanations describe prediction behavior rather than proving the cause of a cybersecurity incident.
-
----
-
-## 09 / Live Network Intelligence
-
-NOXIS extends historical classification with experimental analysis of actual local network traffic.
-
-A dedicated behavioral intelligence pipeline captures network observations, extracts flow statistics and analyzes deviations from a locally trained baseline.
+A separate behavioral model analyzes traffic characteristics extracted from completed rotating capture windows.
 
 ```mermaid
-flowchart LR
-    A[Local Network] --> B[Npcap]
-    B --> C[Dumpcap]
-    C --> D[Rotating Captures]
-    D --> E[Scapy]
-    E --> F[23 Behavioral Features]
-    F --> G[Isolation Forest]
-    G --> H[Live Intelligence API]
-    H --> I[Interactive Dashboard]
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#171717','primaryTextColor':'#ffffff','primaryBorderColor':'#555555','lineColor':'#888888'}}}%%
+flowchart TD
+    A["Physical Network Adapter"]
+    B["Npcap / Dumpcap"]
+    C["Rotating PCAPNG Captures"]
+    D["Scapy Packet Processing"]
+    E["Flow Segment Aggregation"]
+    F["23 Behavioral Features"]
+    G["Isolation Forest"]
+    H["Behavioral Anomaly Scores"]
+    I["NOXIS Live API"]
+    J["SIGNALS Workspace"]
+
+    A --> B --> C --> D --> E
+    E --> F --> G --> H --> I --> J
 ```
 
-### Behavioral Feature Engineering
+### Behavioral Feature Space
 
-| Feature Group | Observations |
+| Domain | Extracted observations |
 |---|---|
-| Traffic volume | Packet and byte counts |
-| Flow timing | Duration and interarrival statistics |
-| Directional behavior | Bidirectional packets and bytes |
-| Packet distribution | Mean, minimum, maximum and deviation |
-| Transmission rates | Packets and bytes per second |
-| Transport characteristics | TCP flags and protocol indicators |
+| Volume | Observed packets and bytes |
+| Timing | Duration and interarrival statistics |
+| Direction | Bidirectional packet and byte counts |
+| Distribution | Packet size statistics |
+| Rate | Packet and byte transmission rates |
+| Transport | TCP flags and protocol indicators |
 
 ### Local Behavioral Experiment
 
-| Measurement | Result |
+| Experiment | Result |
 |---|---:|
 | Capture windows | 14 |
 | Eligible flow segments | 193 |
 | Training segments | 120 |
-| Validation segments | 73 |
+| Chronological validation segments | 73 |
 | Behavioral features | 23 |
 | Flagged validation segments | 5 |
 | Validation flagging rate | 6.85% |
 
-The local dataset is unlabelled and experimental. Flagged observations indicate unusual behavior, not confirmed cyberattacks.
+The local behavioral model uses a small, unlabelled training baseline.
 
-The live engine processes completed rotating capture windows rather than performing inline packet-by-packet prevention.
+An unusual flow is not necessarily malicious. The observed flagging rate is neither a false-positive rate nor a measured cyberattack detection rate.
 
----
-
-## 10 / VELOCITY — The Intelligence Experience
-
-VELOCITY is the interactive interface developed for NOXIS.
-
-Designed around a minimal monochromatic visual identity, it combines dynamic visualization, evidence inspection and dedicated analytical workspaces.
-
-### COMMAND
-
-Operational overview, dataset intelligence, model performance and research metrics.
-
-### DETECT
-
-Interactive network classification with supervised predictions, neural intelligence and feature-level explanations.
-
-### SIGNALS
-
-Live network instrumentation, behavioral anomaly inference, connection observations and historical replay.
-
-### TRACE
-
-Interactive evidence relationships, model contributions and explainability visualizations.
-
-### NEURAL
-
-Machine learning evaluations, neural architecture and anomaly detection research.
-
-### ARCHIVE
-
-Investigation records, evidence management, review priorities and case status.
-
-### DOSSIER
-
-Structured analytical findings and exportable investigation evidence.
-
-### SYSTEM
-
-Hardware instrumentation, CPU utilization, memory observations and GPU telemetry.
+The system performs near-live analysis of completed capture windows, not inline packet-by-packet prevention.
 
 ---
 
-## 11 / Technology Ecosystem
+## 06 / VELOCITY
 
 <div align="center">
 
-### Artificial Intelligence
+<br>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-black?style=for-the-badge&logo=pytorch)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-black?style=for-the-badge&logo=scikitlearn)
-![XGBoost](https://img.shields.io/badge/XGBoost-black?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-black?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-black?style=for-the-badge)
+# V E L O C I T Y
 
-### Data & Backend
+**THE INTELLIGENCE EXPERIENCE**
 
-![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
-![NumPy](https://img.shields.io/badge/NumPy-black?style=for-the-badge&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-black?style=for-the-badge&logo=pandas)
-![FastAPI](https://img.shields.io/badge/FastAPI-black?style=for-the-badge&logo=fastapi)
-![SQLite](https://img.shields.io/badge/SQLite-black?style=for-the-badge&logo=sqlite)
+*Minimal by design. Dynamic by nature.*
 
-### Interface & Visualization
-
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)
-![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=threedotjs)
-![D3](https://img.shields.io/badge/D3.js-black?style=for-the-badge&logo=d3dotjs)
-![Vite](https://img.shields.io/badge/Vite-black?style=for-the-badge&logo=vite)
-
-### Network & Hardware
-
-![NVIDIA](https://img.shields.io/badge/NVIDIA_CUDA-black?style=for-the-badge&logo=nvidia)
-![Wireshark](https://img.shields.io/badge/Dumpcap-black?style=for-the-badge&logo=wireshark)
-![Scapy](https://img.shields.io/badge/Scapy-black?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
-![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge)
+<br>
 
 </div>
 
+VELOCITY is the custom interface developed for NOXIS, combining a monochromatic visual identity, dynamic WebGL graphics and interactive analytical workspaces.
+
+The experience is designed around evidence exploration rather than conventional administrative dashboards.
+
+| Workspace | Intelligence capability |
+|---|---|
+| **01 — COMMAND** | Research metrics, model performance and operational overview |
+| **02 — DETECT** | Interactive AI classification and network record investigation |
+| **03 — SIGNALS** | Live network observations, anomaly inference and historical replay |
+| **04 — TRACE** | Explainable predictions and interactive evidence relationships |
+| **05 — NEURAL** | Machine learning evaluation and neural model research |
+| **06 — ARCHIVE** | Investigation records, review priorities and case management |
+| **07 — DOSSIER** | Structured findings and analytical evidence export |
+| **08 — SYSTEM** | CPU, memory and GPU instrumentation |
+
+### Experience Architecture
+
+```text
+VELOCITY
+    │
+    ├── Kinetic WebGL Environment
+    ├── Interactive Intelligence Workspaces
+    ├── Dynamic Evidence Visualization
+    ├── Shared Investigation Context
+    ├── Live Network Data Streams
+    └── Hardware Instrumentation
+```
+
+Built with React, TypeScript, Three.js, Motion, GSAP, D3 and ECharts.
+
 ---
 
-## 12 / Repository Structure
+## 07 / ENGINEERING
+
+### Technology Ecosystem
+
+| Layer | Technologies |
+|---|---|
+| Machine Learning | Scikit-learn, XGBoost, LightGBM |
+| Deep Learning | PyTorch, CUDA |
+| Explainability | SHAP |
+| Data Engineering | NumPy, Pandas |
+| Network Instrumentation | Npcap, Dumpcap, Scapy |
+| Backend Services | Python, FastAPI, Uvicorn |
+| Persistence | SQLite |
+| Frontend | React, TypeScript, Vite |
+| Interactive Graphics | Three.js, GSAP, Motion |
+| Visualization | D3, ECharts |
+| Verification | Pytest |
+| Development Environment | Windows, Ubuntu WSL2 |
+
+### Repository Organization
 
 ```text
 NOXIS/
@@ -417,9 +437,9 @@ NOXIS/
 │   └── live_ai.py
 │
 ├── src/
+│   ├── intelligence.py
 │   ├── neural_model.py
 │   ├── anomaly_model.py
-│   ├── intelligence.py
 │   ├── explainability.py
 │   └── live_flows.py
 │
@@ -435,161 +455,157 @@ NOXIS/
 ├── tests/
 │   └── Backend regression tests
 │
+├── requirements-lock.txt
+│
 └── README.md
 ```
 
----
+### Engineering Verification
 
-## 13 / Execution & Reproducibility
-
-This repository is a source-only research release.
-
-Private network captures, local databases, development environments, trained model weights and datasets are not distributed.
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/HaziqBinAfzal/NOXIS.git
-cd NOXIS
-```
-
-### Build the Interface
-
-```bash
-cd monolith
-npm ci
-npm run build
-cd ..
-```
-
-### Start the Backend
-
-After configuring the Python environment, datasets, trained model artifacts and required evaluation reports:
-
-```bash
-bash scripts/start-noxis.sh
-```
-
-Local application address:
-
-```text
-http://127.0.0.1:8878
-```
-
-### Live Network Requirements
-
-- Windows network host
-- Compatible Npcap installation
-- Dumpcap packet acquisition
-- Python and Scapy
-- Local network sensor configuration
-- Trained behavioral baseline model
-
-Additional environment configuration is required for a fresh installation. The complete live-model training and setup workflow is not currently packaged as an automated installer.
-
-Npcap is installed separately and is not redistributed through this repository.
-
----
-
-## 14 / Verification
-
-| Component | Verification Status |
+| Component | Status |
 |---|---|
 | Backend regression tests | 15/15 passed |
-| Frontend production build | Passed |
+| Production frontend build | Passed |
 | CUDA model inference | Verified locally |
-| SHAP attribution integration | Verified |
+| SHAP contribution integration | Verified |
 | Neural intelligence integration | Verified |
-| Network feature extraction | Verified |
-| Rotating packet acquisition | Verified |
+| TCP and UDP feature extraction | Verified |
+| Continuous rotating capture | Verified |
 | Experimental live inference API | Verified |
 
 Full browser interaction regression testing remains outstanding.
 
 ---
 
-## 15 / Research Principles & Limitations
+## 08 / EXECUTION
 
-NOXIS was developed around the following principles:
+### Release Scope
 
-- Evidence-driven intelligence
-- Explainable decision-making
-- Transparent model evaluation
-- Separation of historical and live intelligence
-- Human oversight
-- Responsible network monitoring
-- Local processing and privacy awareness
+This repository contains the source code of NOXIS.
 
-NOXIS is an educational research prototype, not a certified production intrusion detection or prevention system.
+To preserve privacy and reduce repository size, private network captures, local databases, datasets, trained model weights and development environments are excluded.
 
-It does not automatically block network traffic, establish confirmed attack attribution or guarantee complete network visibility.
+A fresh clone requires additional environment configuration and model artifact preparation.
 
-The live behavioral model has not been evaluated against independently labelled attack traffic. Its findings require human investigation.
+### Clone
 
-Network monitoring must only be performed on authorized systems and networks.
+```bash
+git clone https://github.com/HaziqBinAfzal/NOXIS.git
+
+cd NOXIS
+```
+
+### Build VELOCITY
+
+```bash
+cd monolith
+
+npm ci
+
+npm run build
+
+cd ..
+```
+
+### Start NOXIS
+
+After preparing the required Python environment, datasets, trained model artifacts and evaluation reports:
+
+```bash
+bash scripts/start-noxis.sh
+```
+
+**Local interface**
+
+```text
+http://127.0.0.1:8878
+```
+
+### Live Intelligence Requirements
+
+- Windows network host
+- Compatible Npcap installation
+- Dumpcap capture utility
+- Python and Scapy
+- Local sensor configuration
+- Trained local behavioral model
+
+The local behavioral baseline, trained model and private packet captures are not distributed.
+
+The complete live training and installation workflow is not yet packaged as an automated installer. Npcap is installed separately and is not redistributed through this repository.
 
 ---
 
-## 16 / Internship & Learning Outcomes
+## 09 / RESPONSIBLE INTELLIGENCE
 
-**Organization:** DecodeLabs
+NOXIS is developed as an educational and experimental research platform.
 
-**Internship:** Artificial Intelligence
+Its architecture prioritizes interpretable findings, local processing, transparent research evaluation and human oversight.
 
-**Assignment:** Week 02 — Data Classification Using AI
+**Capabilities and boundaries**
 
-Through this project, I explored how machine learning classification can be extended into a practical cybersecurity research application.
+- Predictions support investigation rather than replace human judgment.
+- Behavioral anomalies do not establish confirmed attack activity.
+- Network observations do not guarantee complete traffic visibility.
+- Live anomalies are not automatically archived as incidents.
+- Network traffic is not automatically blocked.
+- Independent live attack validation remains outstanding.
+- Independent neural anomaly test evaluation remains outstanding.
+- Production security certification is not claimed.
 
-The project brings together:
+Network monitoring must only be performed on systems and networks for which appropriate authorization has been granted.
 
-- Data preparation and preprocessing
-- Supervised machine learning
-- Deep neural networks
-- GPU acceleration
-- Comparative model evaluation
-- Explainable artificial intelligence
-- Behavioral anomaly detection
-- Network traffic analysis
-- API development
-- Interactive frontend engineering
-- Software verification
+Third-party software, datasets and dependencies remain subject to their respective licensing requirements.
 
 ---
 
-## 17 / Developer
+## 10 / THE PROJECT
 
 <div align="center">
 
-### Haziq Shahzad
+**HAZIQ SHAHZAD**
 
 Artificial Intelligence · Cybersecurity · Intelligent Systems
 
-[![GitHub](https://img.shields.io/badge/GitHub-HaziqBinAfzal-black?style=for-the-badge&logo=github)](https://github.com/HaziqBinAfzal)
+<br>
+
+![DecodeLabs](https://img.shields.io/badge/DECODELABS-AI_INTERNSHIP-151515?style=for-the-badge)
+![Assignment](https://img.shields.io/badge/WEEK_02-DATA_CLASSIFICATION-151515?style=for-the-badge)
 
 </div>
 
+NOXIS was developed as part of the DecodeLabs Artificial Intelligence Internship, Week 02 — Data Classification Using AI.
+
+The project explores how fundamental classification concepts can evolve into an integrated cybersecurity research application through data engineering, classical machine learning, GPU-accelerated neural networks, explainable AI, network instrumentation and interactive software engineering.
+
 Development and technical implementation were assisted by OpenAI ChatGPT.
 
-Third-party software, research datasets and libraries remain subject to their respective licensing requirements.
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-HAZIQBINAFZAL-151515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HaziqBinAfzal)
+
+</div>
 
 ---
 
 <div align="center">
 
+<br>
+
 # N O X I S
 
-**Intelligence Beyond Classification.**
+**INTELLIGENCE BEYOND CLASSIFICATION**
 
-*Observe the behavior.*
+<br>
 
-*Understand the evidence.*
+Observe the behavior.
 
-*Investigate the unknown.*
+Understand the evidence.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Investigate the unknown.
 
-NETWORK INTELLIGENCE RESEARCH
+<br>
 
-DECODELABS · 2026
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:202020,100:080808&height=60&section=footer&text=NOXIS%20%2F%20RESEARCH%20%2F%202026&fontSize=12&fontColor=AAAAAA" width="100%" alt="NOXIS Research 2026"/>
 
 </div>
